@@ -1,0 +1,7040 @@
+{
+  "tzdb_version": "2026e",
+  "as_of": "2026-11-20",
+  "year": 2027,
+  "country_count": 247,
+  "zone_count": 418,
+  "countries": [
+    {
+      "code": "AD",
+      "name": "Andorra",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Andorra",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Dubai",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "AF",
+      "name": "Afghanistan",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Kabul",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "AG",
+      "name": "Antigua and Barbuda",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Antigua",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "AI",
+      "name": "Anguilla",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Anguilla",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "AL",
+      "name": "Albania",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Tirane",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AM",
+      "name": "Armenia",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Yerevan",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "AO",
+      "name": "Angola",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Luanda",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "AQ",
+      "name": "Antarctica",
+      "status": "partial",
+      "zone_count": 10,
+      "changing_zone_count": 2,
+      "forward_dates": [
+        "2027-03-28",
+        "2027-09-26"
+      ],
+      "back_dates": [
+        "2027-04-04",
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Antarctica/Casey",
+          "changes": []
+        },
+        {
+          "tz": "Antarctica/Davis",
+          "changes": []
+        },
+        {
+          "tz": "Antarctica/DumontDUrville",
+          "changes": []
+        },
+        {
+          "tz": "Antarctica/Mawson",
+          "changes": []
+        },
+        {
+          "tz": "Antarctica/McMurdo",
+          "changes": [
+            {
+              "direction": "back",
+              "local_date": "2027-04-04",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-04-03T14:00:00Z",
+              "offset_before": "UTC+13:00",
+              "offset_after": "UTC+12:00"
+            },
+            {
+              "direction": "forward",
+              "local_date": "2027-09-26",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-09-25T14:00:00Z",
+              "offset_before": "UTC+12:00",
+              "offset_after": "UTC+13:00"
+            }
+          ]
+        },
+        {
+          "tz": "Antarctica/Palmer",
+          "changes": []
+        },
+        {
+          "tz": "Antarctica/Rothera",
+          "changes": []
+        },
+        {
+          "tz": "Antarctica/Syowa",
+          "changes": []
+        },
+        {
+          "tz": "Antarctica/Troll",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "01:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+00:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "01:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+00:00"
+            }
+          ]
+        },
+        {
+          "tz": "Antarctica/Vostok",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "status": "none",
+      "zone_count": 12,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Argentina/Buenos_Aires",
+          "changes": []
+        },
+        {
+          "tz": "America/Argentina/Catamarca",
+          "changes": []
+        },
+        {
+          "tz": "America/Argentina/Cordoba",
+          "changes": []
+        },
+        {
+          "tz": "America/Argentina/Jujuy",
+          "changes": []
+        },
+        {
+          "tz": "America/Argentina/La_Rioja",
+          "changes": []
+        },
+        {
+          "tz": "America/Argentina/Mendoza",
+          "changes": []
+        },
+        {
+          "tz": "America/Argentina/Rio_Gallegos",
+          "changes": []
+        },
+        {
+          "tz": "America/Argentina/Salta",
+          "changes": []
+        },
+        {
+          "tz": "America/Argentina/San_Juan",
+          "changes": []
+        },
+        {
+          "tz": "America/Argentina/San_Luis",
+          "changes": []
+        },
+        {
+          "tz": "America/Argentina/Tucuman",
+          "changes": []
+        },
+        {
+          "tz": "America/Argentina/Ushuaia",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "AS",
+      "name": "American Samoa",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Pago_Pago",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "AT",
+      "name": "Austria",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Vienna",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "status": "partial",
+      "zone_count": 12,
+      "changing_zone_count": 7,
+      "forward_dates": [
+        "2027-10-03"
+      ],
+      "back_dates": [
+        "2027-04-04"
+      ],
+      "zones": [
+        {
+          "tz": "Antarctica/Macquarie",
+          "changes": [
+            {
+              "direction": "back",
+              "local_date": "2027-04-04",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-04-03T16:00:00Z",
+              "offset_before": "UTC+11:00",
+              "offset_after": "UTC+10:00"
+            },
+            {
+              "direction": "forward",
+              "local_date": "2027-10-03",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-10-02T16:00:00Z",
+              "offset_before": "UTC+10:00",
+              "offset_after": "UTC+11:00"
+            }
+          ]
+        },
+        {
+          "tz": "Australia/Adelaide",
+          "changes": [
+            {
+              "direction": "back",
+              "local_date": "2027-04-04",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-04-03T16:30:00Z",
+              "offset_before": "UTC+10:30",
+              "offset_after": "UTC+09:30"
+            },
+            {
+              "direction": "forward",
+              "local_date": "2027-10-03",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-10-02T16:30:00Z",
+              "offset_before": "UTC+09:30",
+              "offset_after": "UTC+10:30"
+            }
+          ]
+        },
+        {
+          "tz": "Australia/Brisbane",
+          "changes": []
+        },
+        {
+          "tz": "Australia/Broken_Hill",
+          "changes": [
+            {
+              "direction": "back",
+              "local_date": "2027-04-04",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-04-03T16:30:00Z",
+              "offset_before": "UTC+10:30",
+              "offset_after": "UTC+09:30"
+            },
+            {
+              "direction": "forward",
+              "local_date": "2027-10-03",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-10-02T16:30:00Z",
+              "offset_before": "UTC+09:30",
+              "offset_after": "UTC+10:30"
+            }
+          ]
+        },
+        {
+          "tz": "Australia/Darwin",
+          "changes": []
+        },
+        {
+          "tz": "Australia/Eucla",
+          "changes": []
+        },
+        {
+          "tz": "Australia/Hobart",
+          "changes": [
+            {
+              "direction": "back",
+              "local_date": "2027-04-04",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-04-03T16:00:00Z",
+              "offset_before": "UTC+11:00",
+              "offset_after": "UTC+10:00"
+            },
+            {
+              "direction": "forward",
+              "local_date": "2027-10-03",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-10-02T16:00:00Z",
+              "offset_before": "UTC+10:00",
+              "offset_after": "UTC+11:00"
+            }
+          ]
+        },
+        {
+          "tz": "Australia/Lindeman",
+          "changes": []
+        },
+        {
+          "tz": "Australia/Lord_Howe",
+          "changes": [
+            {
+              "direction": "back",
+              "local_date": "2027-04-04",
+              "local_before": "02:00",
+              "local_after": "01:30",
+              "utc": "2027-04-03T15:00:00Z",
+              "offset_before": "UTC+11:00",
+              "offset_after": "UTC+10:30"
+            },
+            {
+              "direction": "forward",
+              "local_date": "2027-10-03",
+              "local_before": "02:00",
+              "local_after": "02:30",
+              "utc": "2027-10-02T15:30:00Z",
+              "offset_before": "UTC+10:30",
+              "offset_after": "UTC+11:00"
+            }
+          ]
+        },
+        {
+          "tz": "Australia/Melbourne",
+          "changes": [
+            {
+              "direction": "back",
+              "local_date": "2027-04-04",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-04-03T16:00:00Z",
+              "offset_before": "UTC+11:00",
+              "offset_after": "UTC+10:00"
+            },
+            {
+              "direction": "forward",
+              "local_date": "2027-10-03",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-10-02T16:00:00Z",
+              "offset_before": "UTC+10:00",
+              "offset_after": "UTC+11:00"
+            }
+          ]
+        },
+        {
+          "tz": "Australia/Perth",
+          "changes": []
+        },
+        {
+          "tz": "Australia/Sydney",
+          "changes": [
+            {
+              "direction": "back",
+              "local_date": "2027-04-04",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-04-03T16:00:00Z",
+              "offset_before": "UTC+11:00",
+              "offset_after": "UTC+10:00"
+            },
+            {
+              "direction": "forward",
+              "local_date": "2027-10-03",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-10-02T16:00:00Z",
+              "offset_before": "UTC+10:00",
+              "offset_after": "UTC+11:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AW",
+      "name": "Aruba",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Aruba",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "AX",
+      "name": "Åland Islands",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Mariehamn",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "03:00",
+              "local_after": "04:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "04:00",
+              "local_after": "03:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AZ",
+      "name": "Azerbaijan",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Baku",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "BA",
+      "name": "Bosnia and Herzegovina",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Sarajevo",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BB",
+      "name": "Barbados",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Barbados",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "BD",
+      "name": "Bangladesh",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Dhaka",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Brussels",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BF",
+      "name": "Burkina Faso",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Ouagadougou",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Sofia",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "03:00",
+              "local_after": "04:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "04:00",
+              "local_after": "03:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BH",
+      "name": "Bahrain",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Bahrain",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "BI",
+      "name": "Burundi",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Bujumbura",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "BJ",
+      "name": "Benin",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Porto-Novo",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "BL",
+      "name": "Saint Barthélemy",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/St_Barthelemy",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "BM",
+      "name": "Bermuda",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-14"
+      ],
+      "back_dates": [
+        "2027-11-07"
+      ],
+      "zones": [
+        {
+          "tz": "Atlantic/Bermuda",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T05:00:00Z",
+              "offset_before": "UTC-03:00",
+              "offset_after": "UTC-04:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BN",
+      "name": "Brunei Darussalam",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Brunei",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "BO",
+      "name": "Bolivia",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/La_Paz",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "BQ",
+      "name": "Bonaire, Sint Eustatius and Saba",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Kralendijk",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "status": "none",
+      "zone_count": 16,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Araguaina",
+          "changes": []
+        },
+        {
+          "tz": "America/Bahia",
+          "changes": []
+        },
+        {
+          "tz": "America/Belem",
+          "changes": []
+        },
+        {
+          "tz": "America/Boa_Vista",
+          "changes": []
+        },
+        {
+          "tz": "America/Campo_Grande",
+          "changes": []
+        },
+        {
+          "tz": "America/Cuiaba",
+          "changes": []
+        },
+        {
+          "tz": "America/Eirunepe",
+          "changes": []
+        },
+        {
+          "tz": "America/Fortaleza",
+          "changes": []
+        },
+        {
+          "tz": "America/Maceio",
+          "changes": []
+        },
+        {
+          "tz": "America/Manaus",
+          "changes": []
+        },
+        {
+          "tz": "America/Noronha",
+          "changes": []
+        },
+        {
+          "tz": "America/Porto_Velho",
+          "changes": []
+        },
+        {
+          "tz": "America/Recife",
+          "changes": []
+        },
+        {
+          "tz": "America/Rio_Branco",
+          "changes": []
+        },
+        {
+          "tz": "America/Santarem",
+          "changes": []
+        },
+        {
+          "tz": "America/Sao_Paulo",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "BS",
+      "name": "Bahamas",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-14"
+      ],
+      "back_dates": [
+        "2027-11-07"
+      ],
+      "zones": [
+        {
+          "tz": "America/Nassau",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "BT",
+      "name": "Bhutan",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Thimphu",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "BW",
+      "name": "Botswana",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Gaborone",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "BY",
+      "name": "Belarus",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Europe/Minsk",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "BZ",
+      "name": "Belize",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Belize",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "status": "partial",
+      "zone_count": 23,
+      "changing_zone_count": 10,
+      "forward_dates": [
+        "2027-03-14"
+      ],
+      "back_dates": [
+        "2027-11-07"
+      ],
+      "zones": [
+        {
+          "tz": "America/Atikokan",
+          "changes": []
+        },
+        {
+          "tz": "America/Blanc-Sablon",
+          "changes": []
+        },
+        {
+          "tz": "America/Cambridge_Bay",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T09:00:00Z",
+              "offset_before": "UTC-07:00",
+              "offset_after": "UTC-06:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T08:00:00Z",
+              "offset_before": "UTC-06:00",
+              "offset_after": "UTC-07:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Creston",
+          "changes": []
+        },
+        {
+          "tz": "America/Dawson",
+          "changes": []
+        },
+        {
+          "tz": "America/Dawson_Creek",
+          "changes": []
+        },
+        {
+          "tz": "America/Edmonton",
+          "changes": []
+        },
+        {
+          "tz": "America/Fort_Nelson",
+          "changes": []
+        },
+        {
+          "tz": "America/Glace_Bay",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T05:00:00Z",
+              "offset_before": "UTC-03:00",
+              "offset_after": "UTC-04:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Goose_Bay",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T05:00:00Z",
+              "offset_before": "UTC-03:00",
+              "offset_after": "UTC-04:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Halifax",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T05:00:00Z",
+              "offset_before": "UTC-03:00",
+              "offset_after": "UTC-04:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Inuvik",
+          "changes": []
+        },
+        {
+          "tz": "America/Iqaluit",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Moncton",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T05:00:00Z",
+              "offset_before": "UTC-03:00",
+              "offset_after": "UTC-04:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Rankin_Inlet",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T08:00:00Z",
+              "offset_before": "UTC-06:00",
+              "offset_after": "UTC-05:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-06:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Regina",
+          "changes": []
+        },
+        {
+          "tz": "America/Resolute",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T08:00:00Z",
+              "offset_before": "UTC-06:00",
+              "offset_after": "UTC-05:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-06:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/St_Johns",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T05:30:00Z",
+              "offset_before": "UTC-03:30",
+              "offset_after": "UTC-02:30"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T04:30:00Z",
+              "offset_before": "UTC-02:30",
+              "offset_after": "UTC-03:30"
+            }
+          ]
+        },
+        {
+          "tz": "America/Swift_Current",
+          "changes": []
+        },
+        {
+          "tz": "America/Toronto",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Vancouver",
+          "changes": []
+        },
+        {
+          "tz": "America/Whitehorse",
+          "changes": []
+        },
+        {
+          "tz": "America/Winnipeg",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "CC",
+      "name": "Cocos (Keeling) Islands",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Indian/Cocos",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "CD",
+      "name": "Congo, The Democratic Republic of the",
+      "status": "none",
+      "zone_count": 2,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Kinshasa",
+          "changes": []
+        },
+        {
+          "tz": "Africa/Lubumbashi",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "CF",
+      "name": "Central African Republic",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Bangui",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "CG",
+      "name": "Congo",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Brazzaville",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Zurich",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CI",
+      "name": "Côte d'Ivoire",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Abidjan",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "CK",
+      "name": "Cook Islands",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Rarotonga",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "CL",
+      "name": "Chile",
+      "status": "partial",
+      "zone_count": 4,
+      "changing_zone_count": 2,
+      "forward_dates": [
+        "2027-09-04",
+        "2027-09-05"
+      ],
+      "back_dates": [
+        "2027-04-03"
+      ],
+      "zones": [
+        {
+          "tz": "America/Coyhaique",
+          "changes": []
+        },
+        {
+          "tz": "America/Punta_Arenas",
+          "changes": []
+        },
+        {
+          "tz": "America/Santiago",
+          "changes": [
+            {
+              "direction": "back",
+              "local_date": "2027-04-03",
+              "local_before": "00:00",
+              "local_after": "23:00",
+              "utc": "2027-04-04T03:00:00Z",
+              "offset_before": "UTC-03:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "forward",
+              "local_date": "2027-09-05",
+              "local_before": "00:00",
+              "local_after": "01:00",
+              "utc": "2027-09-05T04:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-03:00"
+            }
+          ]
+        },
+        {
+          "tz": "Pacific/Easter",
+          "changes": [
+            {
+              "direction": "back",
+              "local_date": "2027-04-03",
+              "local_before": "22:00",
+              "local_after": "21:00",
+              "utc": "2027-04-04T03:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-06:00"
+            },
+            {
+              "direction": "forward",
+              "local_date": "2027-09-04",
+              "local_before": "22:00",
+              "local_after": "23:00",
+              "utc": "2027-09-05T04:00:00Z",
+              "offset_before": "UTC-06:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CM",
+      "name": "Cameroon",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Douala",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "name": "China",
+      "status": "none",
+      "zone_count": 2,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Shanghai",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Urumqi",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Bogota",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "CR",
+      "name": "Costa Rica",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Costa_Rica",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "CU",
+      "name": "Cuba",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-14"
+      ],
+      "back_dates": [
+        "2027-11-07"
+      ],
+      "zones": [
+        {
+          "tz": "America/Havana",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "00:00",
+              "local_after": "01:00",
+              "utc": "2027-03-14T05:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "01:00",
+              "local_after": "00:00",
+              "utc": "2027-11-07T05:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CV",
+      "name": "Cabo Verde",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Atlantic/Cape_Verde",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "CW",
+      "name": "Curaçao",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Curacao",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "CX",
+      "name": "Christmas Island",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Indian/Christmas",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "status": "change",
+      "zone_count": 2,
+      "changing_zone_count": 2,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Asia/Famagusta",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "03:00",
+              "local_after": "04:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "04:00",
+              "local_after": "03:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        },
+        {
+          "tz": "Asia/Nicosia",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "03:00",
+              "local_after": "04:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "04:00",
+              "local_after": "03:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Prague",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "status": "change",
+      "zone_count": 2,
+      "changing_zone_count": 2,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Berlin",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        },
+        {
+          "tz": "Europe/Busingen",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "DJ",
+      "name": "Djibouti",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Djibouti",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Copenhagen",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "DM",
+      "name": "Dominica",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Dominica",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "DO",
+      "name": "Dominican Republic",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Santo_Domingo",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "DZ",
+      "name": "Algeria",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Algiers",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "EC",
+      "name": "Ecuador",
+      "status": "none",
+      "zone_count": 2,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Guayaquil",
+          "changes": []
+        },
+        {
+          "tz": "Pacific/Galapagos",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Tallinn",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "03:00",
+              "local_after": "04:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "04:00",
+              "local_after": "03:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "EG",
+      "name": "Egypt",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-04-30"
+      ],
+      "back_dates": [
+        "2027-10-28"
+      ],
+      "zones": [
+        {
+          "tz": "Africa/Cairo",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-04-30",
+              "local_before": "00:00",
+              "local_after": "01:00",
+              "utc": "2027-04-29T22:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-28",
+              "local_before": "00:00",
+              "local_after": "23:00",
+              "utc": "2027-10-28T21:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "EH",
+      "name": "Western Sahara",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/El_Aaiun",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "ER",
+      "name": "Eritrea",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Asmara",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "status": "change",
+      "zone_count": 3,
+      "changing_zone_count": 3,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Africa/Ceuta",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        },
+        {
+          "tz": "Atlantic/Canary",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "01:00",
+              "local_after": "02:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+00:00",
+              "offset_after": "UTC+01:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+00:00"
+            }
+          ]
+        },
+        {
+          "tz": "Europe/Madrid",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ET",
+      "name": "Ethiopia",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Addis_Ababa",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Helsinki",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "03:00",
+              "local_after": "04:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "04:00",
+              "local_after": "03:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "FJ",
+      "name": "Fiji",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Fiji",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "FK",
+      "name": "Falkland Islands (Malvinas)",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Atlantic/Stanley",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "FM",
+      "name": "Micronesia, Federated States of",
+      "status": "none",
+      "zone_count": 3,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Chuuk",
+          "changes": []
+        },
+        {
+          "tz": "Pacific/Kosrae",
+          "changes": []
+        },
+        {
+          "tz": "Pacific/Pohnpei",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "FO",
+      "name": "Faroe Islands",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Atlantic/Faroe",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "01:00",
+              "local_after": "02:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+00:00",
+              "offset_after": "UTC+01:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Paris",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "GA",
+      "name": "Gabon",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Libreville",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/London",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "01:00",
+              "local_after": "02:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+00:00",
+              "offset_after": "UTC+01:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "GD",
+      "name": "Grenada",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Grenada",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "GE",
+      "name": "Georgia",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Tbilisi",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "GF",
+      "name": "French Guiana",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Cayenne",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "GG",
+      "name": "Guernsey",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Guernsey",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "01:00",
+              "local_after": "02:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+00:00",
+              "offset_after": "UTC+01:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "GH",
+      "name": "Ghana",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Accra",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "GI",
+      "name": "Gibraltar",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Gibraltar",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "GL",
+      "name": "Greenland",
+      "status": "partial",
+      "zone_count": 4,
+      "changing_zone_count": 3,
+      "forward_dates": [
+        "2027-03-14",
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-30",
+        "2027-11-07"
+      ],
+      "zones": [
+        {
+          "tz": "America/Danmarkshavn",
+          "changes": []
+        },
+        {
+          "tz": "America/Nuuk",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "23:00",
+              "local_after": "00:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC-02:00",
+              "offset_after": "UTC-01:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-30",
+              "local_before": "00:00",
+              "local_after": "23:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC-01:00",
+              "offset_after": "UTC-02:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Scoresbysund",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "23:00",
+              "local_after": "00:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC-02:00",
+              "offset_after": "UTC-01:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-30",
+              "local_before": "00:00",
+              "local_after": "23:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC-01:00",
+              "offset_after": "UTC-02:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Thule",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T05:00:00Z",
+              "offset_before": "UTC-03:00",
+              "offset_after": "UTC-04:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "GM",
+      "name": "Gambia",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Banjul",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "GN",
+      "name": "Guinea",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Conakry",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "GP",
+      "name": "Guadeloupe",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Guadeloupe",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "GQ",
+      "name": "Equatorial Guinea",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Malabo",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Athens",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "03:00",
+              "local_after": "04:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "04:00",
+              "local_after": "03:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "GS",
+      "name": "South Georgia and the South Sandwich Islands",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Atlantic/South_Georgia",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "GT",
+      "name": "Guatemala",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Guatemala",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "GU",
+      "name": "Guam",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Guam",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "GW",
+      "name": "Guinea-Bissau",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Bissau",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "GY",
+      "name": "Guyana",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Guyana",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "HK",
+      "name": "Hong Kong",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Hong_Kong",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "HN",
+      "name": "Honduras",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Tegucigalpa",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Zagreb",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "HT",
+      "name": "Haiti",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-14"
+      ],
+      "back_dates": [
+        "2027-11-07"
+      ],
+      "zones": [
+        {
+          "tz": "America/Port-au-Prince",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Budapest",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia",
+      "status": "none",
+      "zone_count": 4,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Jakarta",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Jayapura",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Makassar",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Pontianak",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Dublin",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "01:00",
+              "local_after": "02:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+00:00",
+              "offset_after": "UTC+01:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "IL",
+      "name": "Israel",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-26"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Asia/Jerusalem",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-26",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-26T00:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-10-30T23:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "IM",
+      "name": "Isle of Man",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Isle_of_Man",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "01:00",
+              "local_after": "02:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+00:00",
+              "offset_after": "UTC+01:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Kolkata",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "IO",
+      "name": "British Indian Ocean Territory",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Indian/Chagos",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "IQ",
+      "name": "Iraq",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Baghdad",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "name": "Iran",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Tehran",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Atlantic/Reykjavik",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Rome",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "JE",
+      "name": "Jersey",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Jersey",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "01:00",
+              "local_after": "02:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+00:00",
+              "offset_after": "UTC+01:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "JM",
+      "name": "Jamaica",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Jamaica",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "JO",
+      "name": "Jordan",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Amman",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Tokyo",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "KE",
+      "name": "Kenya",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Nairobi",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "KG",
+      "name": "Kyrgyzstan",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Bishkek",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "KH",
+      "name": "Cambodia",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Phnom_Penh",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "KI",
+      "name": "Kiribati",
+      "status": "none",
+      "zone_count": 3,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Kanton",
+          "changes": []
+        },
+        {
+          "tz": "Pacific/Kiritimati",
+          "changes": []
+        },
+        {
+          "tz": "Pacific/Tarawa",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "KM",
+      "name": "Comoros",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Indian/Comoro",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "KN",
+      "name": "Saint Kitts and Nevis",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/St_Kitts",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "KP",
+      "name": "North Korea",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Pyongyang",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Seoul",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "KW",
+      "name": "Kuwait",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Kuwait",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "KY",
+      "name": "Cayman Islands",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Cayman",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "status": "none",
+      "zone_count": 7,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Almaty",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Aqtau",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Aqtobe",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Atyrau",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Oral",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Qostanay",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Qyzylorda",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "LA",
+      "name": "Laos",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Vientiane",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "LB",
+      "name": "Lebanon",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-30"
+      ],
+      "zones": [
+        {
+          "tz": "Asia/Beirut",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "00:00",
+              "local_after": "01:00",
+              "utc": "2027-03-27T22:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-30",
+              "local_before": "00:00",
+              "local_after": "23:00",
+              "utc": "2027-10-30T21:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LC",
+      "name": "Saint Lucia",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/St_Lucia",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "LI",
+      "name": "Liechtenstein",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Vaduz",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LK",
+      "name": "Sri Lanka",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Colombo",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "LR",
+      "name": "Liberia",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Monrovia",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "LS",
+      "name": "Lesotho",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Maseru",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Vilnius",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "03:00",
+              "local_after": "04:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "04:00",
+              "local_after": "03:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Luxembourg",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Riga",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "03:00",
+              "local_after": "04:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "04:00",
+              "local_after": "03:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LY",
+      "name": "Libya",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Tripoli",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MA",
+      "name": "Morocco",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Casablanca",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MC",
+      "name": "Monaco",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Monaco",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "MD",
+      "name": "Moldova",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Chisinau",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "03:00",
+              "local_after": "04:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "04:00",
+              "local_after": "03:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ME",
+      "name": "Montenegro",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Podgorica",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "MF",
+      "name": "Saint Martin (French part)",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Marigot",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MG",
+      "name": "Madagascar",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Indian/Antananarivo",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MH",
+      "name": "Marshall Islands",
+      "status": "none",
+      "zone_count": 2,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Kwajalein",
+          "changes": []
+        },
+        {
+          "tz": "Pacific/Majuro",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MK",
+      "name": "North Macedonia",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Skopje",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ML",
+      "name": "Mali",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Bamako",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MM",
+      "name": "Myanmar",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Yangon",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MN",
+      "name": "Mongolia",
+      "status": "none",
+      "zone_count": 2,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Hovd",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Ulaanbaatar",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MO",
+      "name": "Macao",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Macau",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MP",
+      "name": "Northern Mariana Islands",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Saipan",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MQ",
+      "name": "Martinique",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Martinique",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MR",
+      "name": "Mauritania",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Nouakchott",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MS",
+      "name": "Montserrat",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Montserrat",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Malta",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "MU",
+      "name": "Mauritius",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Indian/Mauritius",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MV",
+      "name": "Maldives",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Indian/Maldives",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MW",
+      "name": "Malawi",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Blantyre",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "status": "partial",
+      "zone_count": 12,
+      "changing_zone_count": 4,
+      "forward_dates": [
+        "2027-03-14"
+      ],
+      "back_dates": [
+        "2027-11-07"
+      ],
+      "zones": [
+        {
+          "tz": "America/Bahia_Banderas",
+          "changes": []
+        },
+        {
+          "tz": "America/Cancun",
+          "changes": []
+        },
+        {
+          "tz": "America/Chihuahua",
+          "changes": []
+        },
+        {
+          "tz": "America/Ciudad_Juarez",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T09:00:00Z",
+              "offset_before": "UTC-07:00",
+              "offset_after": "UTC-06:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T08:00:00Z",
+              "offset_before": "UTC-06:00",
+              "offset_after": "UTC-07:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Hermosillo",
+          "changes": []
+        },
+        {
+          "tz": "America/Matamoros",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T08:00:00Z",
+              "offset_before": "UTC-06:00",
+              "offset_after": "UTC-05:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-06:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Mazatlan",
+          "changes": []
+        },
+        {
+          "tz": "America/Merida",
+          "changes": []
+        },
+        {
+          "tz": "America/Mexico_City",
+          "changes": []
+        },
+        {
+          "tz": "America/Monterrey",
+          "changes": []
+        },
+        {
+          "tz": "America/Ojinaga",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T08:00:00Z",
+              "offset_before": "UTC-06:00",
+              "offset_after": "UTC-05:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-06:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Tijuana",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T10:00:00Z",
+              "offset_before": "UTC-08:00",
+              "offset_after": "UTC-07:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T09:00:00Z",
+              "offset_before": "UTC-07:00",
+              "offset_after": "UTC-08:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "MY",
+      "name": "Malaysia",
+      "status": "none",
+      "zone_count": 2,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Kuala_Lumpur",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Kuching",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "MZ",
+      "name": "Mozambique",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Maputo",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "NA",
+      "name": "Namibia",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Windhoek",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "NC",
+      "name": "New Caledonia",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Noumea",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "NE",
+      "name": "Niger",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Niamey",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "NF",
+      "name": "Norfolk Island",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-10-03"
+      ],
+      "back_dates": [
+        "2027-04-04"
+      ],
+      "zones": [
+        {
+          "tz": "Pacific/Norfolk",
+          "changes": [
+            {
+              "direction": "back",
+              "local_date": "2027-04-04",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-04-03T15:00:00Z",
+              "offset_before": "UTC+12:00",
+              "offset_after": "UTC+11:00"
+            },
+            {
+              "direction": "forward",
+              "local_date": "2027-10-03",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-10-02T15:00:00Z",
+              "offset_before": "UTC+11:00",
+              "offset_after": "UTC+12:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NG",
+      "name": "Nigeria",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Lagos",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "NI",
+      "name": "Nicaragua",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Managua",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Amsterdam",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Oslo",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NP",
+      "name": "Nepal",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Kathmandu",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "NR",
+      "name": "Nauru",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Nauru",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "NU",
+      "name": "Niue",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Niue",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "NZ",
+      "name": "New Zealand",
+      "status": "change",
+      "zone_count": 2,
+      "changing_zone_count": 2,
+      "forward_dates": [
+        "2027-09-26"
+      ],
+      "back_dates": [
+        "2027-04-04"
+      ],
+      "zones": [
+        {
+          "tz": "Pacific/Auckland",
+          "changes": [
+            {
+              "direction": "back",
+              "local_date": "2027-04-04",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-04-03T14:00:00Z",
+              "offset_before": "UTC+13:00",
+              "offset_after": "UTC+12:00"
+            },
+            {
+              "direction": "forward",
+              "local_date": "2027-09-26",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-09-25T14:00:00Z",
+              "offset_before": "UTC+12:00",
+              "offset_after": "UTC+13:00"
+            }
+          ]
+        },
+        {
+          "tz": "Pacific/Chatham",
+          "changes": [
+            {
+              "direction": "back",
+              "local_date": "2027-04-04",
+              "local_before": "03:45",
+              "local_after": "02:45",
+              "utc": "2027-04-03T14:00:00Z",
+              "offset_before": "UTC+13:45",
+              "offset_after": "UTC+12:45"
+            },
+            {
+              "direction": "forward",
+              "local_date": "2027-09-26",
+              "local_before": "02:45",
+              "local_after": "03:45",
+              "utc": "2027-09-25T14:00:00Z",
+              "offset_before": "UTC+12:45",
+              "offset_after": "UTC+13:45"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "OM",
+      "name": "Oman",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Muscat",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "PA",
+      "name": "Panama",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Panama",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "PE",
+      "name": "Peru",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Lima",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "PF",
+      "name": "French Polynesia",
+      "status": "none",
+      "zone_count": 3,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Gambier",
+          "changes": []
+        },
+        {
+          "tz": "Pacific/Marquesas",
+          "changes": []
+        },
+        {
+          "tz": "Pacific/Tahiti",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "PG",
+      "name": "Papua New Guinea",
+      "status": "none",
+      "zone_count": 2,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Bougainville",
+          "changes": []
+        },
+        {
+          "tz": "Pacific/Port_Moresby",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "PH",
+      "name": "Philippines",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Manila",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "PK",
+      "name": "Pakistan",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Karachi",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Warsaw",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "PM",
+      "name": "Saint Pierre and Miquelon",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-14"
+      ],
+      "back_dates": [
+        "2027-11-07"
+      ],
+      "zones": [
+        {
+          "tz": "America/Miquelon",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T05:00:00Z",
+              "offset_before": "UTC-03:00",
+              "offset_after": "UTC-02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T04:00:00Z",
+              "offset_before": "UTC-02:00",
+              "offset_after": "UTC-03:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "PN",
+      "name": "Pitcairn",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Pitcairn",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "PR",
+      "name": "Puerto Rico",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Puerto_Rico",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "PS",
+      "name": "Palestine, State of",
+      "status": "change",
+      "zone_count": 2,
+      "changing_zone_count": 2,
+      "forward_dates": [
+        "2027-03-27"
+      ],
+      "back_dates": [
+        "2027-10-30"
+      ],
+      "zones": [
+        {
+          "tz": "Asia/Gaza",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-27",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-27T00:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-30",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-10-29T23:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        },
+        {
+          "tz": "Asia/Hebron",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-27",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-27T00:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-30",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-10-29T23:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "status": "change",
+      "zone_count": 3,
+      "changing_zone_count": 3,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Atlantic/Azores",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "00:00",
+              "local_after": "01:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC-01:00",
+              "offset_after": "UTC+00:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "01:00",
+              "local_after": "00:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+00:00",
+              "offset_after": "UTC-01:00"
+            }
+          ]
+        },
+        {
+          "tz": "Atlantic/Madeira",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "01:00",
+              "local_after": "02:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+00:00",
+              "offset_after": "UTC+01:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+00:00"
+            }
+          ]
+        },
+        {
+          "tz": "Europe/Lisbon",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "01:00",
+              "local_after": "02:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+00:00",
+              "offset_after": "UTC+01:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "PW",
+      "name": "Palau",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Palau",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "PY",
+      "name": "Paraguay",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Asuncion",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "QA",
+      "name": "Qatar",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Qatar",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "RE",
+      "name": "Réunion",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Indian/Reunion",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Bucharest",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "03:00",
+              "local_after": "04:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "04:00",
+              "local_after": "03:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "RS",
+      "name": "Serbia",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Belgrade",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "name": "Russian Federation",
+      "status": "none",
+      "zone_count": 26,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Anadyr",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Barnaul",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Chita",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Irkutsk",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Kamchatka",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Khandyga",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Krasnoyarsk",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Magadan",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Novokuznetsk",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Novosibirsk",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Omsk",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Sakhalin",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Srednekolymsk",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Tomsk",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Ust-Nera",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Vladivostok",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Yakutsk",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Yekaterinburg",
+          "changes": []
+        },
+        {
+          "tz": "Europe/Astrakhan",
+          "changes": []
+        },
+        {
+          "tz": "Europe/Kaliningrad",
+          "changes": []
+        },
+        {
+          "tz": "Europe/Kirov",
+          "changes": []
+        },
+        {
+          "tz": "Europe/Moscow",
+          "changes": []
+        },
+        {
+          "tz": "Europe/Samara",
+          "changes": []
+        },
+        {
+          "tz": "Europe/Saratov",
+          "changes": []
+        },
+        {
+          "tz": "Europe/Ulyanovsk",
+          "changes": []
+        },
+        {
+          "tz": "Europe/Volgograd",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "RW",
+      "name": "Rwanda",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Kigali",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Riyadh",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "SB",
+      "name": "Solomon Islands",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Guadalcanal",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "SC",
+      "name": "Seychelles",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Indian/Mahe",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "SD",
+      "name": "Sudan",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Khartoum",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Stockholm",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Singapore",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "SH",
+      "name": "Saint Helena, Ascension and Tristan da Cunha",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Atlantic/St_Helena",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Ljubljana",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SJ",
+      "name": "Svalbard and Jan Mayen",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Arctic/Longyearbyen",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Bratislava",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SL",
+      "name": "Sierra Leone",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Freetown",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "SM",
+      "name": "San Marino",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/San_Marino",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SN",
+      "name": "Senegal",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Dakar",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "SO",
+      "name": "Somalia",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Mogadishu",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "SR",
+      "name": "Suriname",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Paramaribo",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "SS",
+      "name": "South Sudan",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Juba",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "ST",
+      "name": "Sao Tome and Principe",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Sao_Tome",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "SV",
+      "name": "El Salvador",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/El_Salvador",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "SX",
+      "name": "Sint Maarten (Dutch part)",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Lower_Princes",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "SY",
+      "name": "Syria",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Damascus",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "SZ",
+      "name": "Eswatini",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Mbabane",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "TC",
+      "name": "Turks and Caicos Islands",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-14"
+      ],
+      "back_dates": [
+        "2027-11-07"
+      ],
+      "zones": [
+        {
+          "tz": "America/Grand_Turk",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TD",
+      "name": "Chad",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Ndjamena",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "TF",
+      "name": "French Southern Territories",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Indian/Kerguelen",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "TG",
+      "name": "Togo",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Lome",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "TH",
+      "name": "Thailand",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Bangkok",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "TJ",
+      "name": "Tajikistan",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Dushanbe",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "TK",
+      "name": "Tokelau",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Fakaofo",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "TL",
+      "name": "Timor-Leste",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Dili",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "TM",
+      "name": "Turkmenistan",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Ashgabat",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "TN",
+      "name": "Tunisia",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Tunis",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "TO",
+      "name": "Tonga",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Tongatapu",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "TR",
+      "name": "Türkiye",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Europe/Istanbul",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "TT",
+      "name": "Trinidad and Tobago",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Port_of_Spain",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "TV",
+      "name": "Tuvalu",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Funafuti",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "name": "Taiwan",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Taipei",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "TZ",
+      "name": "Tanzania",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Dar_es_Salaam",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine",
+      "status": "partial",
+      "zone_count": 2,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Kyiv",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "03:00",
+              "local_after": "04:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+03:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "04:00",
+              "local_after": "03:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+03:00",
+              "offset_after": "UTC+02:00"
+            }
+          ]
+        },
+        {
+          "tz": "Europe/Simferopol",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "UG",
+      "name": "Uganda",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Kampala",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "UM",
+      "name": "United States Minor Outlying Islands",
+      "status": "none",
+      "zone_count": 2,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Midway",
+          "changes": []
+        },
+        {
+          "tz": "Pacific/Wake",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "status": "partial",
+      "zone_count": 29,
+      "changing_zone_count": 27,
+      "forward_dates": [
+        "2027-03-14"
+      ],
+      "back_dates": [
+        "2027-11-07"
+      ],
+      "zones": [
+        {
+          "tz": "America/Adak",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T12:00:00Z",
+              "offset_before": "UTC-10:00",
+              "offset_after": "UTC-09:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T11:00:00Z",
+              "offset_before": "UTC-09:00",
+              "offset_after": "UTC-10:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Anchorage",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T11:00:00Z",
+              "offset_before": "UTC-09:00",
+              "offset_after": "UTC-08:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T10:00:00Z",
+              "offset_before": "UTC-08:00",
+              "offset_after": "UTC-09:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Boise",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T09:00:00Z",
+              "offset_before": "UTC-07:00",
+              "offset_after": "UTC-06:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T08:00:00Z",
+              "offset_before": "UTC-06:00",
+              "offset_after": "UTC-07:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Chicago",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T08:00:00Z",
+              "offset_before": "UTC-06:00",
+              "offset_after": "UTC-05:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-06:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Denver",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T09:00:00Z",
+              "offset_before": "UTC-07:00",
+              "offset_after": "UTC-06:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T08:00:00Z",
+              "offset_before": "UTC-06:00",
+              "offset_after": "UTC-07:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Detroit",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Indiana/Indianapolis",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Indiana/Knox",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T08:00:00Z",
+              "offset_before": "UTC-06:00",
+              "offset_after": "UTC-05:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-06:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Indiana/Marengo",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Indiana/Petersburg",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Indiana/Tell_City",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T08:00:00Z",
+              "offset_before": "UTC-06:00",
+              "offset_after": "UTC-05:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-06:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Indiana/Vevay",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Indiana/Vincennes",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Indiana/Winamac",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Juneau",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T11:00:00Z",
+              "offset_before": "UTC-09:00",
+              "offset_after": "UTC-08:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T10:00:00Z",
+              "offset_before": "UTC-08:00",
+              "offset_after": "UTC-09:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Kentucky/Louisville",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Kentucky/Monticello",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Los_Angeles",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T10:00:00Z",
+              "offset_before": "UTC-08:00",
+              "offset_after": "UTC-07:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T09:00:00Z",
+              "offset_before": "UTC-07:00",
+              "offset_after": "UTC-08:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Menominee",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T08:00:00Z",
+              "offset_before": "UTC-06:00",
+              "offset_after": "UTC-05:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-06:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Metlakatla",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T11:00:00Z",
+              "offset_before": "UTC-09:00",
+              "offset_after": "UTC-08:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T10:00:00Z",
+              "offset_before": "UTC-08:00",
+              "offset_after": "UTC-09:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/New_York",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-04:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T06:00:00Z",
+              "offset_before": "UTC-04:00",
+              "offset_after": "UTC-05:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Nome",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T11:00:00Z",
+              "offset_before": "UTC-09:00",
+              "offset_after": "UTC-08:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T10:00:00Z",
+              "offset_before": "UTC-08:00",
+              "offset_after": "UTC-09:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/North_Dakota/Beulah",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T08:00:00Z",
+              "offset_before": "UTC-06:00",
+              "offset_after": "UTC-05:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-06:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/North_Dakota/Center",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T08:00:00Z",
+              "offset_before": "UTC-06:00",
+              "offset_after": "UTC-05:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-06:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/North_Dakota/New_Salem",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T08:00:00Z",
+              "offset_before": "UTC-06:00",
+              "offset_after": "UTC-05:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T07:00:00Z",
+              "offset_before": "UTC-05:00",
+              "offset_after": "UTC-06:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Phoenix",
+          "changes": []
+        },
+        {
+          "tz": "America/Sitka",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T11:00:00Z",
+              "offset_before": "UTC-09:00",
+              "offset_after": "UTC-08:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T10:00:00Z",
+              "offset_before": "UTC-08:00",
+              "offset_after": "UTC-09:00"
+            }
+          ]
+        },
+        {
+          "tz": "America/Yakutat",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-14",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-14T11:00:00Z",
+              "offset_before": "UTC-09:00",
+              "offset_after": "UTC-08:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-11-07",
+              "local_before": "02:00",
+              "local_after": "01:00",
+              "utc": "2027-11-07T10:00:00Z",
+              "offset_before": "UTC-08:00",
+              "offset_after": "UTC-09:00"
+            }
+          ]
+        },
+        {
+          "tz": "Pacific/Honolulu",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "UY",
+      "name": "Uruguay",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Montevideo",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "UZ",
+      "name": "Uzbekistan",
+      "status": "none",
+      "zone_count": 2,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Samarkand",
+          "changes": []
+        },
+        {
+          "tz": "Asia/Tashkent",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "VA",
+      "name": "Holy See (Vatican City State)",
+      "status": "change",
+      "zone_count": 1,
+      "changing_zone_count": 1,
+      "forward_dates": [
+        "2027-03-28"
+      ],
+      "back_dates": [
+        "2027-10-31"
+      ],
+      "zones": [
+        {
+          "tz": "Europe/Vatican",
+          "changes": [
+            {
+              "direction": "forward",
+              "local_date": "2027-03-28",
+              "local_before": "02:00",
+              "local_after": "03:00",
+              "utc": "2027-03-28T01:00:00Z",
+              "offset_before": "UTC+01:00",
+              "offset_after": "UTC+02:00"
+            },
+            {
+              "direction": "back",
+              "local_date": "2027-10-31",
+              "local_before": "03:00",
+              "local_after": "02:00",
+              "utc": "2027-10-31T01:00:00Z",
+              "offset_before": "UTC+02:00",
+              "offset_after": "UTC+01:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "VC",
+      "name": "Saint Vincent and the Grenadines",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/St_Vincent",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "VE",
+      "name": "Venezuela",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Caracas",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "VG",
+      "name": "Virgin Islands, British",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/Tortola",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "VI",
+      "name": "Virgin Islands, U.S.",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "America/St_Thomas",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "name": "Vietnam",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Ho_Chi_Minh",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "VU",
+      "name": "Vanuatu",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Efate",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "WF",
+      "name": "Wallis and Futuna",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Wallis",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "WS",
+      "name": "Samoa",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Pacific/Apia",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "name": "Yemen",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Asia/Aden",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "YT",
+      "name": "Mayotte",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Indian/Mayotte",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Johannesburg",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "ZM",
+      "name": "Zambia",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Lusaka",
+          "changes": []
+        }
+      ]
+    },
+    {
+      "code": "ZW",
+      "name": "Zimbabwe",
+      "status": "none",
+      "zone_count": 1,
+      "changing_zone_count": 0,
+      "forward_dates": [],
+      "back_dates": [],
+      "zones": [
+        {
+          "tz": "Africa/Harare",
+          "changes": []
+        }
+      ]
+    }
+  ],
+  "source": "IANA Time Zone Database (tzdb 2026e); zone.tab country/region coverage",
+  "generated_on": "2026-11-20",
+  "transition_count": 248,
+  "zone_with_transition_count": 124,
+  "status_counts": {
+    "change": 60,
+    "none": 179,
+    "partial": 8
+  }
+}

@@ -1,0 +1,543 @@
+year,tzdb_version,country_code,country,zone_id,result,direction,local_date,clock_from,clock_to,utc_instant,utc_offset_before,utc_offset_after
+2027,2026e,AF,Afghanistan,Asia/Kabul,no projected offset change,,,,,,,
+2027,2026e,AL,Albania,Europe/Tirane,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,AL,Albania,Europe/Tirane,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,DZ,Algeria,Africa/Algiers,no projected offset change,,,,,,,
+2027,2026e,AS,American Samoa,Pacific/Pago_Pago,no projected offset change,,,,,,,
+2027,2026e,AD,Andorra,Europe/Andorra,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,AD,Andorra,Europe/Andorra,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,AO,Angola,Africa/Luanda,no projected offset change,,,,,,,
+2027,2026e,AI,Anguilla,America/Anguilla,no projected offset change,,,,,,,
+2027,2026e,AQ,Antarctica,Antarctica/Casey,no projected offset change,,,,,,,
+2027,2026e,AQ,Antarctica,Antarctica/Davis,no projected offset change,,,,,,,
+2027,2026e,AQ,Antarctica,Antarctica/DumontDUrville,no projected offset change,,,,,,,
+2027,2026e,AQ,Antarctica,Antarctica/Mawson,no projected offset change,,,,,,,
+2027,2026e,AQ,Antarctica,Antarctica/McMurdo,clock change,back,2027-04-04,03:00,02:00,2027-04-03T14:00:00Z,UTC+13:00,UTC+12:00
+2027,2026e,AQ,Antarctica,Antarctica/McMurdo,clock change,forward,2027-09-26,02:00,03:00,2027-09-25T14:00:00Z,UTC+12:00,UTC+13:00
+2027,2026e,AQ,Antarctica,Antarctica/Palmer,no projected offset change,,,,,,,
+2027,2026e,AQ,Antarctica,Antarctica/Rothera,no projected offset change,,,,,,,
+2027,2026e,AQ,Antarctica,Antarctica/Syowa,no projected offset change,,,,,,,
+2027,2026e,AQ,Antarctica,Antarctica/Troll,clock change,forward,2027-03-28,01:00,03:00,2027-03-28T01:00:00Z,UTC+00:00,UTC+02:00
+2027,2026e,AQ,Antarctica,Antarctica/Troll,clock change,back,2027-10-31,03:00,01:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+00:00
+2027,2026e,AQ,Antarctica,Antarctica/Vostok,no projected offset change,,,,,,,
+2027,2026e,AG,Antigua and Barbuda,America/Antigua,no projected offset change,,,,,,,
+2027,2026e,AR,Argentina,America/Argentina/Buenos_Aires,no projected offset change,,,,,,,
+2027,2026e,AR,Argentina,America/Argentina/Catamarca,no projected offset change,,,,,,,
+2027,2026e,AR,Argentina,America/Argentina/Cordoba,no projected offset change,,,,,,,
+2027,2026e,AR,Argentina,America/Argentina/Jujuy,no projected offset change,,,,,,,
+2027,2026e,AR,Argentina,America/Argentina/La_Rioja,no projected offset change,,,,,,,
+2027,2026e,AR,Argentina,America/Argentina/Mendoza,no projected offset change,,,,,,,
+2027,2026e,AR,Argentina,America/Argentina/Rio_Gallegos,no projected offset change,,,,,,,
+2027,2026e,AR,Argentina,America/Argentina/Salta,no projected offset change,,,,,,,
+2027,2026e,AR,Argentina,America/Argentina/San_Juan,no projected offset change,,,,,,,
+2027,2026e,AR,Argentina,America/Argentina/San_Luis,no projected offset change,,,,,,,
+2027,2026e,AR,Argentina,America/Argentina/Tucuman,no projected offset change,,,,,,,
+2027,2026e,AR,Argentina,America/Argentina/Ushuaia,no projected offset change,,,,,,,
+2027,2026e,AM,Armenia,Asia/Yerevan,no projected offset change,,,,,,,
+2027,2026e,AW,Aruba,America/Aruba,no projected offset change,,,,,,,
+2027,2026e,AU,Australia,Antarctica/Macquarie,clock change,back,2027-04-04,03:00,02:00,2027-04-03T16:00:00Z,UTC+11:00,UTC+10:00
+2027,2026e,AU,Australia,Antarctica/Macquarie,clock change,forward,2027-10-03,02:00,03:00,2027-10-02T16:00:00Z,UTC+10:00,UTC+11:00
+2027,2026e,AU,Australia,Australia/Adelaide,clock change,back,2027-04-04,03:00,02:00,2027-04-03T16:30:00Z,UTC+10:30,UTC+09:30
+2027,2026e,AU,Australia,Australia/Adelaide,clock change,forward,2027-10-03,02:00,03:00,2027-10-02T16:30:00Z,UTC+09:30,UTC+10:30
+2027,2026e,AU,Australia,Australia/Brisbane,no projected offset change,,,,,,,
+2027,2026e,AU,Australia,Australia/Broken_Hill,clock change,back,2027-04-04,03:00,02:00,2027-04-03T16:30:00Z,UTC+10:30,UTC+09:30
+2027,2026e,AU,Australia,Australia/Broken_Hill,clock change,forward,2027-10-03,02:00,03:00,2027-10-02T16:30:00Z,UTC+09:30,UTC+10:30
+2027,2026e,AU,Australia,Australia/Darwin,no projected offset change,,,,,,,
+2027,2026e,AU,Australia,Australia/Eucla,no projected offset change,,,,,,,
+2027,2026e,AU,Australia,Australia/Hobart,clock change,back,2027-04-04,03:00,02:00,2027-04-03T16:00:00Z,UTC+11:00,UTC+10:00
+2027,2026e,AU,Australia,Australia/Hobart,clock change,forward,2027-10-03,02:00,03:00,2027-10-02T16:00:00Z,UTC+10:00,UTC+11:00
+2027,2026e,AU,Australia,Australia/Lindeman,no projected offset change,,,,,,,
+2027,2026e,AU,Australia,Australia/Lord_Howe,clock change,back,2027-04-04,02:00,01:30,2027-04-03T15:00:00Z,UTC+11:00,UTC+10:30
+2027,2026e,AU,Australia,Australia/Lord_Howe,clock change,forward,2027-10-03,02:00,02:30,2027-10-02T15:30:00Z,UTC+10:30,UTC+11:00
+2027,2026e,AU,Australia,Australia/Melbourne,clock change,back,2027-04-04,03:00,02:00,2027-04-03T16:00:00Z,UTC+11:00,UTC+10:00
+2027,2026e,AU,Australia,Australia/Melbourne,clock change,forward,2027-10-03,02:00,03:00,2027-10-02T16:00:00Z,UTC+10:00,UTC+11:00
+2027,2026e,AU,Australia,Australia/Perth,no projected offset change,,,,,,,
+2027,2026e,AU,Australia,Australia/Sydney,clock change,back,2027-04-04,03:00,02:00,2027-04-03T16:00:00Z,UTC+11:00,UTC+10:00
+2027,2026e,AU,Australia,Australia/Sydney,clock change,forward,2027-10-03,02:00,03:00,2027-10-02T16:00:00Z,UTC+10:00,UTC+11:00
+2027,2026e,AT,Austria,Europe/Vienna,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,AT,Austria,Europe/Vienna,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,AZ,Azerbaijan,Asia/Baku,no projected offset change,,,,,,,
+2027,2026e,BS,Bahamas,America/Nassau,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T07:00:00Z,UTC-05:00,UTC-04:00
+2027,2026e,BS,Bahamas,America/Nassau,clock change,back,2027-11-07,02:00,01:00,2027-11-07T06:00:00Z,UTC-04:00,UTC-05:00
+2027,2026e,BH,Bahrain,Asia/Bahrain,no projected offset change,,,,,,,
+2027,2026e,BD,Bangladesh,Asia/Dhaka,no projected offset change,,,,,,,
+2027,2026e,BB,Barbados,America/Barbados,no projected offset change,,,,,,,
+2027,2026e,BY,Belarus,Europe/Minsk,no projected offset change,,,,,,,
+2027,2026e,BE,Belgium,Europe/Brussels,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,BE,Belgium,Europe/Brussels,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,BZ,Belize,America/Belize,no projected offset change,,,,,,,
+2027,2026e,BJ,Benin,Africa/Porto-Novo,no projected offset change,,,,,,,
+2027,2026e,BM,Bermuda,Atlantic/Bermuda,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T06:00:00Z,UTC-04:00,UTC-03:00
+2027,2026e,BM,Bermuda,Atlantic/Bermuda,clock change,back,2027-11-07,02:00,01:00,2027-11-07T05:00:00Z,UTC-03:00,UTC-04:00
+2027,2026e,BT,Bhutan,Asia/Thimphu,no projected offset change,,,,,,,
+2027,2026e,BO,Bolivia,America/La_Paz,no projected offset change,,,,,,,
+2027,2026e,BQ,"Bonaire, Sint Eustatius and Saba",America/Kralendijk,no projected offset change,,,,,,,
+2027,2026e,BA,Bosnia and Herzegovina,Europe/Sarajevo,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,BA,Bosnia and Herzegovina,Europe/Sarajevo,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,BW,Botswana,Africa/Gaborone,no projected offset change,,,,,,,
+2027,2026e,BR,Brazil,America/Araguaina,no projected offset change,,,,,,,
+2027,2026e,BR,Brazil,America/Bahia,no projected offset change,,,,,,,
+2027,2026e,BR,Brazil,America/Belem,no projected offset change,,,,,,,
+2027,2026e,BR,Brazil,America/Boa_Vista,no projected offset change,,,,,,,
+2027,2026e,BR,Brazil,America/Campo_Grande,no projected offset change,,,,,,,
+2027,2026e,BR,Brazil,America/Cuiaba,no projected offset change,,,,,,,
+2027,2026e,BR,Brazil,America/Eirunepe,no projected offset change,,,,,,,
+2027,2026e,BR,Brazil,America/Fortaleza,no projected offset change,,,,,,,
+2027,2026e,BR,Brazil,America/Maceio,no projected offset change,,,,,,,
+2027,2026e,BR,Brazil,America/Manaus,no projected offset change,,,,,,,
+2027,2026e,BR,Brazil,America/Noronha,no projected offset change,,,,,,,
+2027,2026e,BR,Brazil,America/Porto_Velho,no projected offset change,,,,,,,
+2027,2026e,BR,Brazil,America/Recife,no projected offset change,,,,,,,
+2027,2026e,BR,Brazil,America/Rio_Branco,no projected offset change,,,,,,,
+2027,2026e,BR,Brazil,America/Santarem,no projected offset change,,,,,,,
+2027,2026e,BR,Brazil,America/Sao_Paulo,no projected offset change,,,,,,,
+2027,2026e,IO,British Indian Ocean Territory,Indian/Chagos,no projected offset change,,,,,,,
+2027,2026e,BN,Brunei Darussalam,Asia/Brunei,no projected offset change,,,,,,,
+2027,2026e,BG,Bulgaria,Europe/Sofia,clock change,forward,2027-03-28,03:00,04:00,2027-03-28T01:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,BG,Bulgaria,Europe/Sofia,clock change,back,2027-10-31,04:00,03:00,2027-10-31T01:00:00Z,UTC+03:00,UTC+02:00
+2027,2026e,BF,Burkina Faso,Africa/Ouagadougou,no projected offset change,,,,,,,
+2027,2026e,BI,Burundi,Africa/Bujumbura,no projected offset change,,,,,,,
+2027,2026e,CV,Cabo Verde,Atlantic/Cape_Verde,no projected offset change,,,,,,,
+2027,2026e,KH,Cambodia,Asia/Phnom_Penh,no projected offset change,,,,,,,
+2027,2026e,CM,Cameroon,Africa/Douala,no projected offset change,,,,,,,
+2027,2026e,CA,Canada,America/Atikokan,no projected offset change,,,,,,,
+2027,2026e,CA,Canada,America/Blanc-Sablon,no projected offset change,,,,,,,
+2027,2026e,CA,Canada,America/Cambridge_Bay,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T09:00:00Z,UTC-07:00,UTC-06:00
+2027,2026e,CA,Canada,America/Cambridge_Bay,clock change,back,2027-11-07,02:00,01:00,2027-11-07T08:00:00Z,UTC-06:00,UTC-07:00
+2027,2026e,CA,Canada,America/Creston,no projected offset change,,,,,,,
+2027,2026e,CA,Canada,America/Dawson,no projected offset change,,,,,,,
+2027,2026e,CA,Canada,America/Dawson_Creek,no projected offset change,,,,,,,
+2027,2026e,CA,Canada,America/Edmonton,no projected offset change,,,,,,,
+2027,2026e,CA,Canada,America/Fort_Nelson,no projected offset change,,,,,,,
+2027,2026e,CA,Canada,America/Glace_Bay,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T06:00:00Z,UTC-04:00,UTC-03:00
+2027,2026e,CA,Canada,America/Glace_Bay,clock change,back,2027-11-07,02:00,01:00,2027-11-07T05:00:00Z,UTC-03:00,UTC-04:00
+2027,2026e,CA,Canada,America/Goose_Bay,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T06:00:00Z,UTC-04:00,UTC-03:00
+2027,2026e,CA,Canada,America/Goose_Bay,clock change,back,2027-11-07,02:00,01:00,2027-11-07T05:00:00Z,UTC-03:00,UTC-04:00
+2027,2026e,CA,Canada,America/Halifax,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T06:00:00Z,UTC-04:00,UTC-03:00
+2027,2026e,CA,Canada,America/Halifax,clock change,back,2027-11-07,02:00,01:00,2027-11-07T05:00:00Z,UTC-03:00,UTC-04:00
+2027,2026e,CA,Canada,America/Inuvik,no projected offset change,,,,,,,
+2027,2026e,CA,Canada,America/Iqaluit,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T07:00:00Z,UTC-05:00,UTC-04:00
+2027,2026e,CA,Canada,America/Iqaluit,clock change,back,2027-11-07,02:00,01:00,2027-11-07T06:00:00Z,UTC-04:00,UTC-05:00
+2027,2026e,CA,Canada,America/Moncton,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T06:00:00Z,UTC-04:00,UTC-03:00
+2027,2026e,CA,Canada,America/Moncton,clock change,back,2027-11-07,02:00,01:00,2027-11-07T05:00:00Z,UTC-03:00,UTC-04:00
+2027,2026e,CA,Canada,America/Rankin_Inlet,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T08:00:00Z,UTC-06:00,UTC-05:00
+2027,2026e,CA,Canada,America/Rankin_Inlet,clock change,back,2027-11-07,02:00,01:00,2027-11-07T07:00:00Z,UTC-05:00,UTC-06:00
+2027,2026e,CA,Canada,America/Regina,no projected offset change,,,,,,,
+2027,2026e,CA,Canada,America/Resolute,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T08:00:00Z,UTC-06:00,UTC-05:00
+2027,2026e,CA,Canada,America/Resolute,clock change,back,2027-11-07,02:00,01:00,2027-11-07T07:00:00Z,UTC-05:00,UTC-06:00
+2027,2026e,CA,Canada,America/St_Johns,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T05:30:00Z,UTC-03:30,UTC-02:30
+2027,2026e,CA,Canada,America/St_Johns,clock change,back,2027-11-07,02:00,01:00,2027-11-07T04:30:00Z,UTC-02:30,UTC-03:30
+2027,2026e,CA,Canada,America/Swift_Current,no projected offset change,,,,,,,
+2027,2026e,CA,Canada,America/Toronto,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T07:00:00Z,UTC-05:00,UTC-04:00
+2027,2026e,CA,Canada,America/Toronto,clock change,back,2027-11-07,02:00,01:00,2027-11-07T06:00:00Z,UTC-04:00,UTC-05:00
+2027,2026e,CA,Canada,America/Vancouver,no projected offset change,,,,,,,
+2027,2026e,CA,Canada,America/Whitehorse,no projected offset change,,,,,,,
+2027,2026e,CA,Canada,America/Winnipeg,no projected offset change,,,,,,,
+2027,2026e,KY,Cayman Islands,America/Cayman,no projected offset change,,,,,,,
+2027,2026e,CF,Central African Republic,Africa/Bangui,no projected offset change,,,,,,,
+2027,2026e,TD,Chad,Africa/Ndjamena,no projected offset change,,,,,,,
+2027,2026e,CL,Chile,America/Coyhaique,no projected offset change,,,,,,,
+2027,2026e,CL,Chile,America/Punta_Arenas,no projected offset change,,,,,,,
+2027,2026e,CL,Chile,America/Santiago,clock change,back,2027-04-03,00:00,23:00,2027-04-04T03:00:00Z,UTC-03:00,UTC-04:00
+2027,2026e,CL,Chile,America/Santiago,clock change,forward,2027-09-05,00:00,01:00,2027-09-05T04:00:00Z,UTC-04:00,UTC-03:00
+2027,2026e,CL,Chile,Pacific/Easter,clock change,back,2027-04-03,22:00,21:00,2027-04-04T03:00:00Z,UTC-05:00,UTC-06:00
+2027,2026e,CL,Chile,Pacific/Easter,clock change,forward,2027-09-04,22:00,23:00,2027-09-05T04:00:00Z,UTC-06:00,UTC-05:00
+2027,2026e,CN,China,Asia/Shanghai,no projected offset change,,,,,,,
+2027,2026e,CN,China,Asia/Urumqi,no projected offset change,,,,,,,
+2027,2026e,CX,Christmas Island,Indian/Christmas,no projected offset change,,,,,,,
+2027,2026e,CC,Cocos (Keeling) Islands,Indian/Cocos,no projected offset change,,,,,,,
+2027,2026e,CO,Colombia,America/Bogota,no projected offset change,,,,,,,
+2027,2026e,KM,Comoros,Indian/Comoro,no projected offset change,,,,,,,
+2027,2026e,CG,Congo,Africa/Brazzaville,no projected offset change,,,,,,,
+2027,2026e,CD,"Congo, The Democratic Republic of the",Africa/Kinshasa,no projected offset change,,,,,,,
+2027,2026e,CD,"Congo, The Democratic Republic of the",Africa/Lubumbashi,no projected offset change,,,,,,,
+2027,2026e,CK,Cook Islands,Pacific/Rarotonga,no projected offset change,,,,,,,
+2027,2026e,CR,Costa Rica,America/Costa_Rica,no projected offset change,,,,,,,
+2027,2026e,HR,Croatia,Europe/Zagreb,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,HR,Croatia,Europe/Zagreb,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,CU,Cuba,America/Havana,clock change,forward,2027-03-14,00:00,01:00,2027-03-14T05:00:00Z,UTC-05:00,UTC-04:00
+2027,2026e,CU,Cuba,America/Havana,clock change,back,2027-11-07,01:00,00:00,2027-11-07T05:00:00Z,UTC-04:00,UTC-05:00
+2027,2026e,CW,Curaçao,America/Curacao,no projected offset change,,,,,,,
+2027,2026e,CY,Cyprus,Asia/Famagusta,clock change,forward,2027-03-28,03:00,04:00,2027-03-28T01:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,CY,Cyprus,Asia/Famagusta,clock change,back,2027-10-31,04:00,03:00,2027-10-31T01:00:00Z,UTC+03:00,UTC+02:00
+2027,2026e,CY,Cyprus,Asia/Nicosia,clock change,forward,2027-03-28,03:00,04:00,2027-03-28T01:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,CY,Cyprus,Asia/Nicosia,clock change,back,2027-10-31,04:00,03:00,2027-10-31T01:00:00Z,UTC+03:00,UTC+02:00
+2027,2026e,CZ,Czechia,Europe/Prague,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,CZ,Czechia,Europe/Prague,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,CI,Côte d'Ivoire,Africa/Abidjan,no projected offset change,,,,,,,
+2027,2026e,DK,Denmark,Europe/Copenhagen,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,DK,Denmark,Europe/Copenhagen,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,DJ,Djibouti,Africa/Djibouti,no projected offset change,,,,,,,
+2027,2026e,DM,Dominica,America/Dominica,no projected offset change,,,,,,,
+2027,2026e,DO,Dominican Republic,America/Santo_Domingo,no projected offset change,,,,,,,
+2027,2026e,EC,Ecuador,America/Guayaquil,no projected offset change,,,,,,,
+2027,2026e,EC,Ecuador,Pacific/Galapagos,no projected offset change,,,,,,,
+2027,2026e,EG,Egypt,Africa/Cairo,clock change,forward,2027-04-30,00:00,01:00,2027-04-29T22:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,EG,Egypt,Africa/Cairo,clock change,back,2027-10-28,00:00,23:00,2027-10-28T21:00:00Z,UTC+03:00,UTC+02:00
+2027,2026e,SV,El Salvador,America/El_Salvador,no projected offset change,,,,,,,
+2027,2026e,GQ,Equatorial Guinea,Africa/Malabo,no projected offset change,,,,,,,
+2027,2026e,ER,Eritrea,Africa/Asmara,no projected offset change,,,,,,,
+2027,2026e,EE,Estonia,Europe/Tallinn,clock change,forward,2027-03-28,03:00,04:00,2027-03-28T01:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,EE,Estonia,Europe/Tallinn,clock change,back,2027-10-31,04:00,03:00,2027-10-31T01:00:00Z,UTC+03:00,UTC+02:00
+2027,2026e,SZ,Eswatini,Africa/Mbabane,no projected offset change,,,,,,,
+2027,2026e,ET,Ethiopia,Africa/Addis_Ababa,no projected offset change,,,,,,,
+2027,2026e,FK,Falkland Islands (Malvinas),Atlantic/Stanley,no projected offset change,,,,,,,
+2027,2026e,FO,Faroe Islands,Atlantic/Faroe,clock change,forward,2027-03-28,01:00,02:00,2027-03-28T01:00:00Z,UTC+00:00,UTC+01:00
+2027,2026e,FO,Faroe Islands,Atlantic/Faroe,clock change,back,2027-10-31,02:00,01:00,2027-10-31T01:00:00Z,UTC+01:00,UTC+00:00
+2027,2026e,FJ,Fiji,Pacific/Fiji,no projected offset change,,,,,,,
+2027,2026e,FI,Finland,Europe/Helsinki,clock change,forward,2027-03-28,03:00,04:00,2027-03-28T01:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,FI,Finland,Europe/Helsinki,clock change,back,2027-10-31,04:00,03:00,2027-10-31T01:00:00Z,UTC+03:00,UTC+02:00
+2027,2026e,FR,France,Europe/Paris,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,FR,France,Europe/Paris,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,GF,French Guiana,America/Cayenne,no projected offset change,,,,,,,
+2027,2026e,PF,French Polynesia,Pacific/Gambier,no projected offset change,,,,,,,
+2027,2026e,PF,French Polynesia,Pacific/Marquesas,no projected offset change,,,,,,,
+2027,2026e,PF,French Polynesia,Pacific/Tahiti,no projected offset change,,,,,,,
+2027,2026e,TF,French Southern Territories,Indian/Kerguelen,no projected offset change,,,,,,,
+2027,2026e,GA,Gabon,Africa/Libreville,no projected offset change,,,,,,,
+2027,2026e,GM,Gambia,Africa/Banjul,no projected offset change,,,,,,,
+2027,2026e,GE,Georgia,Asia/Tbilisi,no projected offset change,,,,,,,
+2027,2026e,DE,Germany,Europe/Berlin,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,DE,Germany,Europe/Berlin,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,DE,Germany,Europe/Busingen,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,DE,Germany,Europe/Busingen,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,GH,Ghana,Africa/Accra,no projected offset change,,,,,,,
+2027,2026e,GI,Gibraltar,Europe/Gibraltar,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,GI,Gibraltar,Europe/Gibraltar,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,GR,Greece,Europe/Athens,clock change,forward,2027-03-28,03:00,04:00,2027-03-28T01:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,GR,Greece,Europe/Athens,clock change,back,2027-10-31,04:00,03:00,2027-10-31T01:00:00Z,UTC+03:00,UTC+02:00
+2027,2026e,GL,Greenland,America/Danmarkshavn,no projected offset change,,,,,,,
+2027,2026e,GL,Greenland,America/Nuuk,clock change,forward,2027-03-28,23:00,00:00,2027-03-28T01:00:00Z,UTC-02:00,UTC-01:00
+2027,2026e,GL,Greenland,America/Nuuk,clock change,back,2027-10-30,00:00,23:00,2027-10-31T01:00:00Z,UTC-01:00,UTC-02:00
+2027,2026e,GL,Greenland,America/Scoresbysund,clock change,forward,2027-03-28,23:00,00:00,2027-03-28T01:00:00Z,UTC-02:00,UTC-01:00
+2027,2026e,GL,Greenland,America/Scoresbysund,clock change,back,2027-10-30,00:00,23:00,2027-10-31T01:00:00Z,UTC-01:00,UTC-02:00
+2027,2026e,GL,Greenland,America/Thule,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T06:00:00Z,UTC-04:00,UTC-03:00
+2027,2026e,GL,Greenland,America/Thule,clock change,back,2027-11-07,02:00,01:00,2027-11-07T05:00:00Z,UTC-03:00,UTC-04:00
+2027,2026e,GD,Grenada,America/Grenada,no projected offset change,,,,,,,
+2027,2026e,GP,Guadeloupe,America/Guadeloupe,no projected offset change,,,,,,,
+2027,2026e,GU,Guam,Pacific/Guam,no projected offset change,,,,,,,
+2027,2026e,GT,Guatemala,America/Guatemala,no projected offset change,,,,,,,
+2027,2026e,GG,Guernsey,Europe/Guernsey,clock change,forward,2027-03-28,01:00,02:00,2027-03-28T01:00:00Z,UTC+00:00,UTC+01:00
+2027,2026e,GG,Guernsey,Europe/Guernsey,clock change,back,2027-10-31,02:00,01:00,2027-10-31T01:00:00Z,UTC+01:00,UTC+00:00
+2027,2026e,GN,Guinea,Africa/Conakry,no projected offset change,,,,,,,
+2027,2026e,GW,Guinea-Bissau,Africa/Bissau,no projected offset change,,,,,,,
+2027,2026e,GY,Guyana,America/Guyana,no projected offset change,,,,,,,
+2027,2026e,HT,Haiti,America/Port-au-Prince,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T07:00:00Z,UTC-05:00,UTC-04:00
+2027,2026e,HT,Haiti,America/Port-au-Prince,clock change,back,2027-11-07,02:00,01:00,2027-11-07T06:00:00Z,UTC-04:00,UTC-05:00
+2027,2026e,VA,Holy See (Vatican City State),Europe/Vatican,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,VA,Holy See (Vatican City State),Europe/Vatican,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,HN,Honduras,America/Tegucigalpa,no projected offset change,,,,,,,
+2027,2026e,HK,Hong Kong,Asia/Hong_Kong,no projected offset change,,,,,,,
+2027,2026e,HU,Hungary,Europe/Budapest,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,HU,Hungary,Europe/Budapest,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,IS,Iceland,Atlantic/Reykjavik,no projected offset change,,,,,,,
+2027,2026e,IN,India,Asia/Kolkata,no projected offset change,,,,,,,
+2027,2026e,ID,Indonesia,Asia/Jakarta,no projected offset change,,,,,,,
+2027,2026e,ID,Indonesia,Asia/Jayapura,no projected offset change,,,,,,,
+2027,2026e,ID,Indonesia,Asia/Makassar,no projected offset change,,,,,,,
+2027,2026e,ID,Indonesia,Asia/Pontianak,no projected offset change,,,,,,,
+2027,2026e,IR,Iran,Asia/Tehran,no projected offset change,,,,,,,
+2027,2026e,IQ,Iraq,Asia/Baghdad,no projected offset change,,,,,,,
+2027,2026e,IE,Ireland,Europe/Dublin,clock change,forward,2027-03-28,01:00,02:00,2027-03-28T01:00:00Z,UTC+00:00,UTC+01:00
+2027,2026e,IE,Ireland,Europe/Dublin,clock change,back,2027-10-31,02:00,01:00,2027-10-31T01:00:00Z,UTC+01:00,UTC+00:00
+2027,2026e,IM,Isle of Man,Europe/Isle_of_Man,clock change,forward,2027-03-28,01:00,02:00,2027-03-28T01:00:00Z,UTC+00:00,UTC+01:00
+2027,2026e,IM,Isle of Man,Europe/Isle_of_Man,clock change,back,2027-10-31,02:00,01:00,2027-10-31T01:00:00Z,UTC+01:00,UTC+00:00
+2027,2026e,IL,Israel,Asia/Jerusalem,clock change,forward,2027-03-26,02:00,03:00,2027-03-26T00:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,IL,Israel,Asia/Jerusalem,clock change,back,2027-10-31,02:00,01:00,2027-10-30T23:00:00Z,UTC+03:00,UTC+02:00
+2027,2026e,IT,Italy,Europe/Rome,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,IT,Italy,Europe/Rome,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,JM,Jamaica,America/Jamaica,no projected offset change,,,,,,,
+2027,2026e,JP,Japan,Asia/Tokyo,no projected offset change,,,,,,,
+2027,2026e,JE,Jersey,Europe/Jersey,clock change,forward,2027-03-28,01:00,02:00,2027-03-28T01:00:00Z,UTC+00:00,UTC+01:00
+2027,2026e,JE,Jersey,Europe/Jersey,clock change,back,2027-10-31,02:00,01:00,2027-10-31T01:00:00Z,UTC+01:00,UTC+00:00
+2027,2026e,JO,Jordan,Asia/Amman,no projected offset change,,,,,,,
+2027,2026e,KZ,Kazakhstan,Asia/Almaty,no projected offset change,,,,,,,
+2027,2026e,KZ,Kazakhstan,Asia/Aqtau,no projected offset change,,,,,,,
+2027,2026e,KZ,Kazakhstan,Asia/Aqtobe,no projected offset change,,,,,,,
+2027,2026e,KZ,Kazakhstan,Asia/Atyrau,no projected offset change,,,,,,,
+2027,2026e,KZ,Kazakhstan,Asia/Oral,no projected offset change,,,,,,,
+2027,2026e,KZ,Kazakhstan,Asia/Qostanay,no projected offset change,,,,,,,
+2027,2026e,KZ,Kazakhstan,Asia/Qyzylorda,no projected offset change,,,,,,,
+2027,2026e,KE,Kenya,Africa/Nairobi,no projected offset change,,,,,,,
+2027,2026e,KI,Kiribati,Pacific/Kanton,no projected offset change,,,,,,,
+2027,2026e,KI,Kiribati,Pacific/Kiritimati,no projected offset change,,,,,,,
+2027,2026e,KI,Kiribati,Pacific/Tarawa,no projected offset change,,,,,,,
+2027,2026e,KW,Kuwait,Asia/Kuwait,no projected offset change,,,,,,,
+2027,2026e,KG,Kyrgyzstan,Asia/Bishkek,no projected offset change,,,,,,,
+2027,2026e,LA,Laos,Asia/Vientiane,no projected offset change,,,,,,,
+2027,2026e,LV,Latvia,Europe/Riga,clock change,forward,2027-03-28,03:00,04:00,2027-03-28T01:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,LV,Latvia,Europe/Riga,clock change,back,2027-10-31,04:00,03:00,2027-10-31T01:00:00Z,UTC+03:00,UTC+02:00
+2027,2026e,LB,Lebanon,Asia/Beirut,clock change,forward,2027-03-28,00:00,01:00,2027-03-27T22:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,LB,Lebanon,Asia/Beirut,clock change,back,2027-10-30,00:00,23:00,2027-10-30T21:00:00Z,UTC+03:00,UTC+02:00
+2027,2026e,LS,Lesotho,Africa/Maseru,no projected offset change,,,,,,,
+2027,2026e,LR,Liberia,Africa/Monrovia,no projected offset change,,,,,,,
+2027,2026e,LY,Libya,Africa/Tripoli,no projected offset change,,,,,,,
+2027,2026e,LI,Liechtenstein,Europe/Vaduz,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,LI,Liechtenstein,Europe/Vaduz,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,LT,Lithuania,Europe/Vilnius,clock change,forward,2027-03-28,03:00,04:00,2027-03-28T01:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,LT,Lithuania,Europe/Vilnius,clock change,back,2027-10-31,04:00,03:00,2027-10-31T01:00:00Z,UTC+03:00,UTC+02:00
+2027,2026e,LU,Luxembourg,Europe/Luxembourg,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,LU,Luxembourg,Europe/Luxembourg,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,MO,Macao,Asia/Macau,no projected offset change,,,,,,,
+2027,2026e,MG,Madagascar,Indian/Antananarivo,no projected offset change,,,,,,,
+2027,2026e,MW,Malawi,Africa/Blantyre,no projected offset change,,,,,,,
+2027,2026e,MY,Malaysia,Asia/Kuala_Lumpur,no projected offset change,,,,,,,
+2027,2026e,MY,Malaysia,Asia/Kuching,no projected offset change,,,,,,,
+2027,2026e,MV,Maldives,Indian/Maldives,no projected offset change,,,,,,,
+2027,2026e,ML,Mali,Africa/Bamako,no projected offset change,,,,,,,
+2027,2026e,MT,Malta,Europe/Malta,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,MT,Malta,Europe/Malta,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,MH,Marshall Islands,Pacific/Kwajalein,no projected offset change,,,,,,,
+2027,2026e,MH,Marshall Islands,Pacific/Majuro,no projected offset change,,,,,,,
+2027,2026e,MQ,Martinique,America/Martinique,no projected offset change,,,,,,,
+2027,2026e,MR,Mauritania,Africa/Nouakchott,no projected offset change,,,,,,,
+2027,2026e,MU,Mauritius,Indian/Mauritius,no projected offset change,,,,,,,
+2027,2026e,YT,Mayotte,Indian/Mayotte,no projected offset change,,,,,,,
+2027,2026e,MX,Mexico,America/Bahia_Banderas,no projected offset change,,,,,,,
+2027,2026e,MX,Mexico,America/Cancun,no projected offset change,,,,,,,
+2027,2026e,MX,Mexico,America/Chihuahua,no projected offset change,,,,,,,
+2027,2026e,MX,Mexico,America/Ciudad_Juarez,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T09:00:00Z,UTC-07:00,UTC-06:00
+2027,2026e,MX,Mexico,America/Ciudad_Juarez,clock change,back,2027-11-07,02:00,01:00,2027-11-07T08:00:00Z,UTC-06:00,UTC-07:00
+2027,2026e,MX,Mexico,America/Hermosillo,no projected offset change,,,,,,,
+2027,2026e,MX,Mexico,America/Matamoros,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T08:00:00Z,UTC-06:00,UTC-05:00
+2027,2026e,MX,Mexico,America/Matamoros,clock change,back,2027-11-07,02:00,01:00,2027-11-07T07:00:00Z,UTC-05:00,UTC-06:00
+2027,2026e,MX,Mexico,America/Mazatlan,no projected offset change,,,,,,,
+2027,2026e,MX,Mexico,America/Merida,no projected offset change,,,,,,,
+2027,2026e,MX,Mexico,America/Mexico_City,no projected offset change,,,,,,,
+2027,2026e,MX,Mexico,America/Monterrey,no projected offset change,,,,,,,
+2027,2026e,MX,Mexico,America/Ojinaga,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T08:00:00Z,UTC-06:00,UTC-05:00
+2027,2026e,MX,Mexico,America/Ojinaga,clock change,back,2027-11-07,02:00,01:00,2027-11-07T07:00:00Z,UTC-05:00,UTC-06:00
+2027,2026e,MX,Mexico,America/Tijuana,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T10:00:00Z,UTC-08:00,UTC-07:00
+2027,2026e,MX,Mexico,America/Tijuana,clock change,back,2027-11-07,02:00,01:00,2027-11-07T09:00:00Z,UTC-07:00,UTC-08:00
+2027,2026e,FM,"Micronesia, Federated States of",Pacific/Chuuk,no projected offset change,,,,,,,
+2027,2026e,FM,"Micronesia, Federated States of",Pacific/Kosrae,no projected offset change,,,,,,,
+2027,2026e,FM,"Micronesia, Federated States of",Pacific/Pohnpei,no projected offset change,,,,,,,
+2027,2026e,MD,Moldova,Europe/Chisinau,clock change,forward,2027-03-28,03:00,04:00,2027-03-28T01:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,MD,Moldova,Europe/Chisinau,clock change,back,2027-10-31,04:00,03:00,2027-10-31T01:00:00Z,UTC+03:00,UTC+02:00
+2027,2026e,MC,Monaco,Europe/Monaco,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,MC,Monaco,Europe/Monaco,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,MN,Mongolia,Asia/Hovd,no projected offset change,,,,,,,
+2027,2026e,MN,Mongolia,Asia/Ulaanbaatar,no projected offset change,,,,,,,
+2027,2026e,ME,Montenegro,Europe/Podgorica,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,ME,Montenegro,Europe/Podgorica,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,MS,Montserrat,America/Montserrat,no projected offset change,,,,,,,
+2027,2026e,MA,Morocco,Africa/Casablanca,no projected offset change,,,,,,,
+2027,2026e,MZ,Mozambique,Africa/Maputo,no projected offset change,,,,,,,
+2027,2026e,MM,Myanmar,Asia/Yangon,no projected offset change,,,,,,,
+2027,2026e,NA,Namibia,Africa/Windhoek,no projected offset change,,,,,,,
+2027,2026e,NR,Nauru,Pacific/Nauru,no projected offset change,,,,,,,
+2027,2026e,NP,Nepal,Asia/Kathmandu,no projected offset change,,,,,,,
+2027,2026e,NL,Netherlands,Europe/Amsterdam,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,NL,Netherlands,Europe/Amsterdam,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,NC,New Caledonia,Pacific/Noumea,no projected offset change,,,,,,,
+2027,2026e,NZ,New Zealand,Pacific/Auckland,clock change,back,2027-04-04,03:00,02:00,2027-04-03T14:00:00Z,UTC+13:00,UTC+12:00
+2027,2026e,NZ,New Zealand,Pacific/Auckland,clock change,forward,2027-09-26,02:00,03:00,2027-09-25T14:00:00Z,UTC+12:00,UTC+13:00
+2027,2026e,NZ,New Zealand,Pacific/Chatham,clock change,back,2027-04-04,03:45,02:45,2027-04-03T14:00:00Z,UTC+13:45,UTC+12:45
+2027,2026e,NZ,New Zealand,Pacific/Chatham,clock change,forward,2027-09-26,02:45,03:45,2027-09-25T14:00:00Z,UTC+12:45,UTC+13:45
+2027,2026e,NI,Nicaragua,America/Managua,no projected offset change,,,,,,,
+2027,2026e,NE,Niger,Africa/Niamey,no projected offset change,,,,,,,
+2027,2026e,NG,Nigeria,Africa/Lagos,no projected offset change,,,,,,,
+2027,2026e,NU,Niue,Pacific/Niue,no projected offset change,,,,,,,
+2027,2026e,NF,Norfolk Island,Pacific/Norfolk,clock change,back,2027-04-04,03:00,02:00,2027-04-03T15:00:00Z,UTC+12:00,UTC+11:00
+2027,2026e,NF,Norfolk Island,Pacific/Norfolk,clock change,forward,2027-10-03,02:00,03:00,2027-10-02T15:00:00Z,UTC+11:00,UTC+12:00
+2027,2026e,KP,North Korea,Asia/Pyongyang,no projected offset change,,,,,,,
+2027,2026e,MK,North Macedonia,Europe/Skopje,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,MK,North Macedonia,Europe/Skopje,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,MP,Northern Mariana Islands,Pacific/Saipan,no projected offset change,,,,,,,
+2027,2026e,NO,Norway,Europe/Oslo,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,NO,Norway,Europe/Oslo,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,OM,Oman,Asia/Muscat,no projected offset change,,,,,,,
+2027,2026e,PK,Pakistan,Asia/Karachi,no projected offset change,,,,,,,
+2027,2026e,PW,Palau,Pacific/Palau,no projected offset change,,,,,,,
+2027,2026e,PS,"Palestine, State of",Asia/Gaza,clock change,forward,2027-03-27,02:00,03:00,2027-03-27T00:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,PS,"Palestine, State of",Asia/Gaza,clock change,back,2027-10-30,02:00,01:00,2027-10-29T23:00:00Z,UTC+03:00,UTC+02:00
+2027,2026e,PS,"Palestine, State of",Asia/Hebron,clock change,forward,2027-03-27,02:00,03:00,2027-03-27T00:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,PS,"Palestine, State of",Asia/Hebron,clock change,back,2027-10-30,02:00,01:00,2027-10-29T23:00:00Z,UTC+03:00,UTC+02:00
+2027,2026e,PA,Panama,America/Panama,no projected offset change,,,,,,,
+2027,2026e,PG,Papua New Guinea,Pacific/Bougainville,no projected offset change,,,,,,,
+2027,2026e,PG,Papua New Guinea,Pacific/Port_Moresby,no projected offset change,,,,,,,
+2027,2026e,PY,Paraguay,America/Asuncion,no projected offset change,,,,,,,
+2027,2026e,PE,Peru,America/Lima,no projected offset change,,,,,,,
+2027,2026e,PH,Philippines,Asia/Manila,no projected offset change,,,,,,,
+2027,2026e,PN,Pitcairn,Pacific/Pitcairn,no projected offset change,,,,,,,
+2027,2026e,PL,Poland,Europe/Warsaw,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,PL,Poland,Europe/Warsaw,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,PT,Portugal,Atlantic/Azores,clock change,forward,2027-03-28,00:00,01:00,2027-03-28T01:00:00Z,UTC-01:00,UTC+00:00
+2027,2026e,PT,Portugal,Atlantic/Azores,clock change,back,2027-10-31,01:00,00:00,2027-10-31T01:00:00Z,UTC+00:00,UTC-01:00
+2027,2026e,PT,Portugal,Atlantic/Madeira,clock change,forward,2027-03-28,01:00,02:00,2027-03-28T01:00:00Z,UTC+00:00,UTC+01:00
+2027,2026e,PT,Portugal,Atlantic/Madeira,clock change,back,2027-10-31,02:00,01:00,2027-10-31T01:00:00Z,UTC+01:00,UTC+00:00
+2027,2026e,PT,Portugal,Europe/Lisbon,clock change,forward,2027-03-28,01:00,02:00,2027-03-28T01:00:00Z,UTC+00:00,UTC+01:00
+2027,2026e,PT,Portugal,Europe/Lisbon,clock change,back,2027-10-31,02:00,01:00,2027-10-31T01:00:00Z,UTC+01:00,UTC+00:00
+2027,2026e,PR,Puerto Rico,America/Puerto_Rico,no projected offset change,,,,,,,
+2027,2026e,QA,Qatar,Asia/Qatar,no projected offset change,,,,,,,
+2027,2026e,RO,Romania,Europe/Bucharest,clock change,forward,2027-03-28,03:00,04:00,2027-03-28T01:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,RO,Romania,Europe/Bucharest,clock change,back,2027-10-31,04:00,03:00,2027-10-31T01:00:00Z,UTC+03:00,UTC+02:00
+2027,2026e,RU,Russian Federation,Asia/Anadyr,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Barnaul,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Chita,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Irkutsk,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Kamchatka,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Khandyga,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Krasnoyarsk,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Magadan,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Novokuznetsk,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Novosibirsk,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Omsk,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Sakhalin,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Srednekolymsk,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Tomsk,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Ust-Nera,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Vladivostok,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Yakutsk,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Asia/Yekaterinburg,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Europe/Astrakhan,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Europe/Kaliningrad,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Europe/Kirov,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Europe/Moscow,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Europe/Samara,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Europe/Saratov,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Europe/Ulyanovsk,no projected offset change,,,,,,,
+2027,2026e,RU,Russian Federation,Europe/Volgograd,no projected offset change,,,,,,,
+2027,2026e,RW,Rwanda,Africa/Kigali,no projected offset change,,,,,,,
+2027,2026e,RE,Réunion,Indian/Reunion,no projected offset change,,,,,,,
+2027,2026e,BL,Saint Barthélemy,America/St_Barthelemy,no projected offset change,,,,,,,
+2027,2026e,SH,"Saint Helena, Ascension and Tristan da Cunha",Atlantic/St_Helena,no projected offset change,,,,,,,
+2027,2026e,KN,Saint Kitts and Nevis,America/St_Kitts,no projected offset change,,,,,,,
+2027,2026e,LC,Saint Lucia,America/St_Lucia,no projected offset change,,,,,,,
+2027,2026e,MF,Saint Martin (French part),America/Marigot,no projected offset change,,,,,,,
+2027,2026e,PM,Saint Pierre and Miquelon,America/Miquelon,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T05:00:00Z,UTC-03:00,UTC-02:00
+2027,2026e,PM,Saint Pierre and Miquelon,America/Miquelon,clock change,back,2027-11-07,02:00,01:00,2027-11-07T04:00:00Z,UTC-02:00,UTC-03:00
+2027,2026e,VC,Saint Vincent and the Grenadines,America/St_Vincent,no projected offset change,,,,,,,
+2027,2026e,WS,Samoa,Pacific/Apia,no projected offset change,,,,,,,
+2027,2026e,SM,San Marino,Europe/San_Marino,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,SM,San Marino,Europe/San_Marino,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,ST,Sao Tome and Principe,Africa/Sao_Tome,no projected offset change,,,,,,,
+2027,2026e,SA,Saudi Arabia,Asia/Riyadh,no projected offset change,,,,,,,
+2027,2026e,SN,Senegal,Africa/Dakar,no projected offset change,,,,,,,
+2027,2026e,RS,Serbia,Europe/Belgrade,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,RS,Serbia,Europe/Belgrade,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,SC,Seychelles,Indian/Mahe,no projected offset change,,,,,,,
+2027,2026e,SL,Sierra Leone,Africa/Freetown,no projected offset change,,,,,,,
+2027,2026e,SG,Singapore,Asia/Singapore,no projected offset change,,,,,,,
+2027,2026e,SX,Sint Maarten (Dutch part),America/Lower_Princes,no projected offset change,,,,,,,
+2027,2026e,SK,Slovakia,Europe/Bratislava,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,SK,Slovakia,Europe/Bratislava,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,SI,Slovenia,Europe/Ljubljana,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,SI,Slovenia,Europe/Ljubljana,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,SB,Solomon Islands,Pacific/Guadalcanal,no projected offset change,,,,,,,
+2027,2026e,SO,Somalia,Africa/Mogadishu,no projected offset change,,,,,,,
+2027,2026e,ZA,South Africa,Africa/Johannesburg,no projected offset change,,,,,,,
+2027,2026e,GS,South Georgia and the South Sandwich Islands,Atlantic/South_Georgia,no projected offset change,,,,,,,
+2027,2026e,KR,South Korea,Asia/Seoul,no projected offset change,,,,,,,
+2027,2026e,SS,South Sudan,Africa/Juba,no projected offset change,,,,,,,
+2027,2026e,ES,Spain,Africa/Ceuta,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,ES,Spain,Africa/Ceuta,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,ES,Spain,Atlantic/Canary,clock change,forward,2027-03-28,01:00,02:00,2027-03-28T01:00:00Z,UTC+00:00,UTC+01:00
+2027,2026e,ES,Spain,Atlantic/Canary,clock change,back,2027-10-31,02:00,01:00,2027-10-31T01:00:00Z,UTC+01:00,UTC+00:00
+2027,2026e,ES,Spain,Europe/Madrid,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,ES,Spain,Europe/Madrid,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,LK,Sri Lanka,Asia/Colombo,no projected offset change,,,,,,,
+2027,2026e,SD,Sudan,Africa/Khartoum,no projected offset change,,,,,,,
+2027,2026e,SR,Suriname,America/Paramaribo,no projected offset change,,,,,,,
+2027,2026e,SJ,Svalbard and Jan Mayen,Arctic/Longyearbyen,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,SJ,Svalbard and Jan Mayen,Arctic/Longyearbyen,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,SE,Sweden,Europe/Stockholm,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,SE,Sweden,Europe/Stockholm,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,CH,Switzerland,Europe/Zurich,clock change,forward,2027-03-28,02:00,03:00,2027-03-28T01:00:00Z,UTC+01:00,UTC+02:00
+2027,2026e,CH,Switzerland,Europe/Zurich,clock change,back,2027-10-31,03:00,02:00,2027-10-31T01:00:00Z,UTC+02:00,UTC+01:00
+2027,2026e,SY,Syria,Asia/Damascus,no projected offset change,,,,,,,
+2027,2026e,TW,Taiwan,Asia/Taipei,no projected offset change,,,,,,,
+2027,2026e,TJ,Tajikistan,Asia/Dushanbe,no projected offset change,,,,,,,
+2027,2026e,TZ,Tanzania,Africa/Dar_es_Salaam,no projected offset change,,,,,,,
+2027,2026e,TH,Thailand,Asia/Bangkok,no projected offset change,,,,,,,
+2027,2026e,TL,Timor-Leste,Asia/Dili,no projected offset change,,,,,,,
+2027,2026e,TG,Togo,Africa/Lome,no projected offset change,,,,,,,
+2027,2026e,TK,Tokelau,Pacific/Fakaofo,no projected offset change,,,,,,,
+2027,2026e,TO,Tonga,Pacific/Tongatapu,no projected offset change,,,,,,,
+2027,2026e,TT,Trinidad and Tobago,America/Port_of_Spain,no projected offset change,,,,,,,
+2027,2026e,TN,Tunisia,Africa/Tunis,no projected offset change,,,,,,,
+2027,2026e,TM,Turkmenistan,Asia/Ashgabat,no projected offset change,,,,,,,
+2027,2026e,TC,Turks and Caicos Islands,America/Grand_Turk,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T07:00:00Z,UTC-05:00,UTC-04:00
+2027,2026e,TC,Turks and Caicos Islands,America/Grand_Turk,clock change,back,2027-11-07,02:00,01:00,2027-11-07T06:00:00Z,UTC-04:00,UTC-05:00
+2027,2026e,TV,Tuvalu,Pacific/Funafuti,no projected offset change,,,,,,,
+2027,2026e,TR,Türkiye,Europe/Istanbul,no projected offset change,,,,,,,
+2027,2026e,UG,Uganda,Africa/Kampala,no projected offset change,,,,,,,
+2027,2026e,UA,Ukraine,Europe/Kyiv,clock change,forward,2027-03-28,03:00,04:00,2027-03-28T01:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,UA,Ukraine,Europe/Kyiv,clock change,back,2027-10-31,04:00,03:00,2027-10-31T01:00:00Z,UTC+03:00,UTC+02:00
+2027,2026e,UA,Ukraine,Europe/Simferopol,no projected offset change,,,,,,,
+2027,2026e,AE,United Arab Emirates,Asia/Dubai,no projected offset change,,,,,,,
+2027,2026e,GB,United Kingdom,Europe/London,clock change,forward,2027-03-28,01:00,02:00,2027-03-28T01:00:00Z,UTC+00:00,UTC+01:00
+2027,2026e,GB,United Kingdom,Europe/London,clock change,back,2027-10-31,02:00,01:00,2027-10-31T01:00:00Z,UTC+01:00,UTC+00:00
+2027,2026e,US,United States,America/Adak,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T12:00:00Z,UTC-10:00,UTC-09:00
+2027,2026e,US,United States,America/Adak,clock change,back,2027-11-07,02:00,01:00,2027-11-07T11:00:00Z,UTC-09:00,UTC-10:00
+2027,2026e,US,United States,America/Anchorage,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T11:00:00Z,UTC-09:00,UTC-08:00
+2027,2026e,US,United States,America/Anchorage,clock change,back,2027-11-07,02:00,01:00,2027-11-07T10:00:00Z,UTC-08:00,UTC-09:00
+2027,2026e,US,United States,America/Boise,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T09:00:00Z,UTC-07:00,UTC-06:00
+2027,2026e,US,United States,America/Boise,clock change,back,2027-11-07,02:00,01:00,2027-11-07T08:00:00Z,UTC-06:00,UTC-07:00
+2027,2026e,US,United States,America/Chicago,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T08:00:00Z,UTC-06:00,UTC-05:00
+2027,2026e,US,United States,America/Chicago,clock change,back,2027-11-07,02:00,01:00,2027-11-07T07:00:00Z,UTC-05:00,UTC-06:00
+2027,2026e,US,United States,America/Denver,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T09:00:00Z,UTC-07:00,UTC-06:00
+2027,2026e,US,United States,America/Denver,clock change,back,2027-11-07,02:00,01:00,2027-11-07T08:00:00Z,UTC-06:00,UTC-07:00
+2027,2026e,US,United States,America/Detroit,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T07:00:00Z,UTC-05:00,UTC-04:00
+2027,2026e,US,United States,America/Detroit,clock change,back,2027-11-07,02:00,01:00,2027-11-07T06:00:00Z,UTC-04:00,UTC-05:00
+2027,2026e,US,United States,America/Indiana/Indianapolis,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T07:00:00Z,UTC-05:00,UTC-04:00
+2027,2026e,US,United States,America/Indiana/Indianapolis,clock change,back,2027-11-07,02:00,01:00,2027-11-07T06:00:00Z,UTC-04:00,UTC-05:00
+2027,2026e,US,United States,America/Indiana/Knox,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T08:00:00Z,UTC-06:00,UTC-05:00
+2027,2026e,US,United States,America/Indiana/Knox,clock change,back,2027-11-07,02:00,01:00,2027-11-07T07:00:00Z,UTC-05:00,UTC-06:00
+2027,2026e,US,United States,America/Indiana/Marengo,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T07:00:00Z,UTC-05:00,UTC-04:00
+2027,2026e,US,United States,America/Indiana/Marengo,clock change,back,2027-11-07,02:00,01:00,2027-11-07T06:00:00Z,UTC-04:00,UTC-05:00
+2027,2026e,US,United States,America/Indiana/Petersburg,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T07:00:00Z,UTC-05:00,UTC-04:00
+2027,2026e,US,United States,America/Indiana/Petersburg,clock change,back,2027-11-07,02:00,01:00,2027-11-07T06:00:00Z,UTC-04:00,UTC-05:00
+2027,2026e,US,United States,America/Indiana/Tell_City,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T08:00:00Z,UTC-06:00,UTC-05:00
+2027,2026e,US,United States,America/Indiana/Tell_City,clock change,back,2027-11-07,02:00,01:00,2027-11-07T07:00:00Z,UTC-05:00,UTC-06:00
+2027,2026e,US,United States,America/Indiana/Vevay,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T07:00:00Z,UTC-05:00,UTC-04:00
+2027,2026e,US,United States,America/Indiana/Vevay,clock change,back,2027-11-07,02:00,01:00,2027-11-07T06:00:00Z,UTC-04:00,UTC-05:00
+2027,2026e,US,United States,America/Indiana/Vincennes,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T07:00:00Z,UTC-05:00,UTC-04:00
+2027,2026e,US,United States,America/Indiana/Vincennes,clock change,back,2027-11-07,02:00,01:00,2027-11-07T06:00:00Z,UTC-04:00,UTC-05:00
+2027,2026e,US,United States,America/Indiana/Winamac,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T07:00:00Z,UTC-05:00,UTC-04:00
+2027,2026e,US,United States,America/Indiana/Winamac,clock change,back,2027-11-07,02:00,01:00,2027-11-07T06:00:00Z,UTC-04:00,UTC-05:00
+2027,2026e,US,United States,America/Juneau,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T11:00:00Z,UTC-09:00,UTC-08:00
+2027,2026e,US,United States,America/Juneau,clock change,back,2027-11-07,02:00,01:00,2027-11-07T10:00:00Z,UTC-08:00,UTC-09:00
+2027,2026e,US,United States,America/Kentucky/Louisville,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T07:00:00Z,UTC-05:00,UTC-04:00
+2027,2026e,US,United States,America/Kentucky/Louisville,clock change,back,2027-11-07,02:00,01:00,2027-11-07T06:00:00Z,UTC-04:00,UTC-05:00
+2027,2026e,US,United States,America/Kentucky/Monticello,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T07:00:00Z,UTC-05:00,UTC-04:00
+2027,2026e,US,United States,America/Kentucky/Monticello,clock change,back,2027-11-07,02:00,01:00,2027-11-07T06:00:00Z,UTC-04:00,UTC-05:00
+2027,2026e,US,United States,America/Los_Angeles,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T10:00:00Z,UTC-08:00,UTC-07:00
+2027,2026e,US,United States,America/Los_Angeles,clock change,back,2027-11-07,02:00,01:00,2027-11-07T09:00:00Z,UTC-07:00,UTC-08:00
+2027,2026e,US,United States,America/Menominee,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T08:00:00Z,UTC-06:00,UTC-05:00
+2027,2026e,US,United States,America/Menominee,clock change,back,2027-11-07,02:00,01:00,2027-11-07T07:00:00Z,UTC-05:00,UTC-06:00
+2027,2026e,US,United States,America/Metlakatla,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T11:00:00Z,UTC-09:00,UTC-08:00
+2027,2026e,US,United States,America/Metlakatla,clock change,back,2027-11-07,02:00,01:00,2027-11-07T10:00:00Z,UTC-08:00,UTC-09:00
+2027,2026e,US,United States,America/New_York,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T07:00:00Z,UTC-05:00,UTC-04:00
+2027,2026e,US,United States,America/New_York,clock change,back,2027-11-07,02:00,01:00,2027-11-07T06:00:00Z,UTC-04:00,UTC-05:00
+2027,2026e,US,United States,America/Nome,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T11:00:00Z,UTC-09:00,UTC-08:00
+2027,2026e,US,United States,America/Nome,clock change,back,2027-11-07,02:00,01:00,2027-11-07T10:00:00Z,UTC-08:00,UTC-09:00
+2027,2026e,US,United States,America/North_Dakota/Beulah,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T08:00:00Z,UTC-06:00,UTC-05:00
+2027,2026e,US,United States,America/North_Dakota/Beulah,clock change,back,2027-11-07,02:00,01:00,2027-11-07T07:00:00Z,UTC-05:00,UTC-06:00
+2027,2026e,US,United States,America/North_Dakota/Center,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T08:00:00Z,UTC-06:00,UTC-05:00
+2027,2026e,US,United States,America/North_Dakota/Center,clock change,back,2027-11-07,02:00,01:00,2027-11-07T07:00:00Z,UTC-05:00,UTC-06:00
+2027,2026e,US,United States,America/North_Dakota/New_Salem,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T08:00:00Z,UTC-06:00,UTC-05:00
+2027,2026e,US,United States,America/North_Dakota/New_Salem,clock change,back,2027-11-07,02:00,01:00,2027-11-07T07:00:00Z,UTC-05:00,UTC-06:00
+2027,2026e,US,United States,America/Phoenix,no projected offset change,,,,,,,
+2027,2026e,US,United States,America/Sitka,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T11:00:00Z,UTC-09:00,UTC-08:00
+2027,2026e,US,United States,America/Sitka,clock change,back,2027-11-07,02:00,01:00,2027-11-07T10:00:00Z,UTC-08:00,UTC-09:00
+2027,2026e,US,United States,America/Yakutat,clock change,forward,2027-03-14,02:00,03:00,2027-03-14T11:00:00Z,UTC-09:00,UTC-08:00
+2027,2026e,US,United States,America/Yakutat,clock change,back,2027-11-07,02:00,01:00,2027-11-07T10:00:00Z,UTC-08:00,UTC-09:00
+2027,2026e,US,United States,Pacific/Honolulu,no projected offset change,,,,,,,
+2027,2026e,UM,United States Minor Outlying Islands,Pacific/Midway,no projected offset change,,,,,,,
+2027,2026e,UM,United States Minor Outlying Islands,Pacific/Wake,no projected offset change,,,,,,,
+2027,2026e,UY,Uruguay,America/Montevideo,no projected offset change,,,,,,,
+2027,2026e,UZ,Uzbekistan,Asia/Samarkand,no projected offset change,,,,,,,
+2027,2026e,UZ,Uzbekistan,Asia/Tashkent,no projected offset change,,,,,,,
+2027,2026e,VU,Vanuatu,Pacific/Efate,no projected offset change,,,,,,,
+2027,2026e,VE,Venezuela,America/Caracas,no projected offset change,,,,,,,
+2027,2026e,VN,Vietnam,Asia/Ho_Chi_Minh,no projected offset change,,,,,,,
+2027,2026e,VG,"Virgin Islands, British",America/Tortola,no projected offset change,,,,,,,
+2027,2026e,VI,"Virgin Islands, U.S.",America/St_Thomas,no projected offset change,,,,,,,
+2027,2026e,WF,Wallis and Futuna,Pacific/Wallis,no projected offset change,,,,,,,
+2027,2026e,EH,Western Sahara,Africa/El_Aaiun,no projected offset change,,,,,,,
+2027,2026e,YE,Yemen,Asia/Aden,no projected offset change,,,,,,,
+2027,2026e,ZM,Zambia,Africa/Lusaka,no projected offset change,,,,,,,
+2027,2026e,ZW,Zimbabwe,Africa/Harare,no projected offset change,,,,,,,
+2027,2026e,AX,Åland Islands,Europe/Mariehamn,clock change,forward,2027-03-28,03:00,04:00,2027-03-28T01:00:00Z,UTC+02:00,UTC+03:00
+2027,2026e,AX,Åland Islands,Europe/Mariehamn,clock change,back,2027-10-31,04:00,03:00,2027-10-31T01:00:00Z,UTC+03:00,UTC+02:00
